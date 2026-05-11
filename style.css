@@ -162,9 +162,47 @@ header h1 {
   color: #8B0000;
   letter-spacing: 0.1em;
   text-transform: uppercase;
+  margin-bottom: 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #D8D8C0;
+}
+
+.panel-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
   margin-bottom: 0.75rem;
   padding-bottom: 0.5rem;
   border-bottom: 1px solid #D8D8C0;
+}
+
+.word-counter {
+  font-size: 0.68rem;
+  color: #bbb;
+  letter-spacing: 0.04em;
+  font-style: italic;
+}
+
+.panel-word-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px dashed #E0DEC8;
+}
+
+.pwh-devanagari {
+  font-family: 'Noto Serif Devanagari', serif;
+  font-size: 1.4rem;
+  color: #1a1a1a;
+  line-height: 1.4;
+}
+
+.pwh-iast {
+  font-size: 0.88rem;
+  font-style: italic;
+  color: #888;
 }
 
 .panel-hint {

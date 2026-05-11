@@ -31,7 +31,14 @@
       id="analysis-panel"
       aria-label="Root analysis panel"
     >
-      <h2 id="panel-title">Root Analysis</h2>
+      <div class="panel-header">
+        <h2 id="panel-title">Root Analysis</h2>
+        <span class="word-counter" id="word-counter"></span>
+      </div>
+      <div class="panel-word-head" id="panel-word-head" hidden>
+        <span class="pwh-devanagari" id="pwh-devanagari"></span>
+        <span class="pwh-iast" id="pwh-iast"></span>
+      </div>
       <p class="panel-hint" id="panel-hint">Click a word to see its etymology.</p>
       <div class="panel-content" id="panel-content"></div>
     </aside>

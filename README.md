@@ -20,6 +20,10 @@ Sadhak is a static, browser-based study tool for reading the Sanskrit *Prajñāp
 - **Save as PDF** — browser print stylesheet included.
 - Fully responsive — sticky side panel on desktop, bottom drawer on mobile.
 
+### Live Demo
+
+**[https://eli20261124.github.io/sadhak-sanskrit/](https://eli20261124.github.io/sadhak-sanskrit/)**
+
 ### Run Locally
 
 ```bash
@@ -59,6 +63,10 @@ Open `http://localhost:8080` in a browser.
 - **高頻詞標記** — 金色★與金色邊框標示常見詞彙。
 - **儲存為PDF** — 內建列印樣式表。
 - 完整響應式設計 — 桌面版側邊固定面板，手機版底部抽屜。
+
+### 線上展示
+
+**[https://eli20261124.github.io/sadhak-sanskrit/](https://eli20261124.github.io/sadhak-sanskrit/)**
 
 ### 本地運行
 

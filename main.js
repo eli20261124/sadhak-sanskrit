@@ -4,6 +4,7 @@ const panelHint = document.getElementById('panel-hint');
 
 let activeBlock = null;
 let lang = 'en';
+const allBlocks = [];
 
 const i18n = {
   en: {
@@ -59,6 +60,18 @@ function applyLang() {
 
 function renderWord(word) {
   panelHint.style.display = 'none';
+
+  // Word header
+  const head = document.getElementById('panel-word-head');
+  head.hidden = false;
+  document.getElementById('pwh-devanagari').textContent = word.devanagari;
+  document.getElementById('pwh-iast').textContent = word.iast;
+
+  // Counter
+  const idx = allBlocks.indexOf(activeBlock);
+  document.getElementById('word-counter').textContent =
+    idx >= 0 ? `${idx + 1} / ${allBlocks.length}` : '';
+
   let html = word.components
     .map(
       (c) => `
@@ -123,6 +136,7 @@ function renderWords(sentences) {
       });
 
       wordsRow.appendChild(block);
+      allBlocks.push(block);
     });
 
     group.appendChild(wordsRow);
@@ -147,4 +161,19 @@ document.getElementById('lang-toggle').addEventListener('click', () => {
 
 document.getElementById('save-btn').addEventListener('click', () => {
   window.print();
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+  if (!allBlocks.length) return;
+  e.preventDefault();
+  const idx = activeBlock ? allBlocks.indexOf(activeBlock) : -1;
+  let next;
+  if (e.key === 'ArrowRight') {
+    next = allBlocks[(idx + 1) % allBlocks.length];
+  } else {
+    next = allBlocks[(idx - 1 + allBlocks.length) % allBlocks.length];
+  }
+  next.click();
+  next.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 });

@@ -1,2 +1,4 @@
 .DS_Store
 venv/
+claude.md
+agent_instructions.md
