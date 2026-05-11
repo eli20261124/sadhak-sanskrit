@@ -1,0 +1,229 @@
+/* === Reset === */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* === Body === */
+body {
+  background-color: #F5F5DC;
+  color: #333333;
+  font-family: Georgia, 'Times New Roman', serif;
+  min-height: 100vh;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+/* === Header === */
+header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  letter-spacing: 0.12em;
+  color: #8B0000;
+  font-variant: small-caps;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #777;
+  font-style: italic;
+  margin-top: 0.4rem;
+  letter-spacing: 0.04em;
+}
+
+/* === App Layout === */
+.app-layout {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* === Sutra Reader === */
+.sutra-reader {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* === Word Block === */
+.word-block {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 15px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  transition: background 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  outline: none;
+}
+
+.word-block:hover {
+  background-color: #EAEAD1;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.word-block:focus-visible {
+  box-shadow: 0 0 0 2px #8B0000;
+}
+
+.word-block.active {
+  background-color: #EAEAD1;
+  border-color: #8B0000;
+  box-shadow: 0 2px 10px rgba(139, 0, 0, 0.14);
+}
+
+/* === High-Frequency Word === */
+.word-block.high-freq-word {
+  border-color: #D4AF37;
+  box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.2);
+}
+
+.word-block.high-freq-word:hover,
+.word-block.high-freq-word.active {
+  border-color: #D4AF37;
+  box-shadow: 0 2px 10px rgba(212, 175, 55, 0.3);
+}
+
+.hf-star {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  font-size: 0.65rem;
+  color: #D4AF37;
+  line-height: 1;
+}
+
+/* === Three-line Typography === */
+.word-devanagari {
+  font-family: 'Noto Serif Devanagari', serif;
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: #1a1a1a;
+}
+
+.word-iast {
+  font-size: 1rem;
+  font-style: italic;
+  color: #666;
+  letter-spacing: 0.02em;
+}
+
+.word-translation {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* === Analysis Panel === */
+.analysis-panel {
+  width: 280px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 2rem;
+  background: #FDFDF5;
+  border: 1px solid #D8D8C0;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+}
+
+.analysis-panel h2 {
+  font-size: 0.8rem;
+  color: #8B0000;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #D8D8C0;
+}
+
+.panel-hint {
+  font-size: 0.85rem;
+  color: #999;
+  font-style: italic;
+}
+
+/* === Component Rows === */
+.component-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.6rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid #EBEBD8;
+}
+
+.component-row:last-child {
+  border-bottom: none;
+}
+
+.component-type {
+  font-size: 0.65rem;
+  letter-spacing: 0.04em;
+  color: #bbb;
+  min-width: 56px;
+  flex-shrink: 0;
+}
+
+.component-value {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.component-value.is-root {
+  color: #8B0000;
+  font-style: italic;
+}
+
+.component-meaning {
+  font-size: 0.82rem;
+  color: #777;
+  flex-basis: 100%;
+  padding-left: calc(56px + 0.6rem);
+}
+
+.component-note {
+  font-size: 0.78rem;
+  font-style: italic;
+  color: #999;
+  flex-basis: 100%;
+  padding-left: calc(56px + 0.6rem);
+  margin-top: 0.2rem;
+  line-height: 1.5;
+}
+
+/* === Responsive — mobile === */
+@media (max-width: 768px) {
+  body {
+    padding-bottom: calc(45vh + 40px);
+  }
+
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .analysis-panel {
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    top: auto;
+    border-radius: 16px 16px 0 0;
+    border-bottom: none;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    max-height: 45vh;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+}

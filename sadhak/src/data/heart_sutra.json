@@ -1,0 +1,443 @@
+[
+  {
+    "id": "sentence-1",
+    "source": "觀自在菩薩行深般若波羅蜜多時",
+    "words": [
+      {
+        "id": "s1-w1",
+        "devanagari": "आर्यावलोकितेश्वरो",
+        "iast": "āryāvalokiteśvaro",
+        "translation": "觀自在",
+        "components": [
+          { "type": "prefix", "value": "ārya", "meaning": "高貴的；聖者" },
+          { "type": "prefix", "value": "ava", "meaning": "向下；朝向" },
+          { "type": "root", "value": "√lok", "meaning": "見；觀察" },
+          { "type": "suffix", "value": "-ita", "meaning": "過去被動分詞語尾" },
+          { "type": "component", "value": "īśvara", "meaning": "自在者；主宰者" }
+        ]
+      },
+      {
+        "id": "s1-w2",
+        "devanagari": "बोधिसत्त्वो",
+        "iast": "bodhisattvo",
+        "translation": "菩薩",
+        "components": [
+          { "type": "root", "value": "√budh", "meaning": "覺悟；了知" },
+          { "type": "suffix", "value": "-i", "meaning": "名詞化語尾，形成bodhi」」" },
+          { "type": "component", "value": "sattva", "meaning": "有情眾生；本質存在" }
+        ]
+      },
+      {
+        "id": "s1-w3",
+        "devanagari": "गम्भीरां",
+        "iast": "gambhīrāṃ",
+        "translation": "深",
+        "components": [
+          { "type": "noun", "value": "gambhīra", "meaning": "深邃的；甚深的" },
+          { "type": "suffix", "value": "-ām", "meaning": "陰性單數業格語尾" }
+        ]
+      },
+      {
+        "id": "s1-w4",
+        "devanagari": "प्रज्ञापारमितां",
+        "iast": "prajñāpāramitāṃ",
+        "translation": "般若波羅蜜多",
+        "is_high_freq": true,
+        "components": [
+          { "type": "prefix", "value": "pra-", "meaning": "向前；超越" },
+          { "type": "root", "value": "√jñā", "meaning": "知曉；認識", "note": "此字根貫穿整部《心經》，代表超越分別意識的直觀智慧，非一般認知之『知』。" },
+          { "type": "component", "value": "pāramitā", "meaning": "到彼岸；圓滿波羅蜜" },
+          { "type": "root", "value": "√pāra", "meaning": "彼岸；超越之岸", "note": "象徵從生死此岸渡至涅槃彼岸，是大乘修行的核心意象。" },
+          { "type": "suffix", "value": "-itā", "meaning": "已到達…的狀態（名詞化）" }
+        ]
+      },
+      {
+        "id": "s1-w5",
+        "devanagari": "चर्यां",
+        "iast": "caryāṃ",
+        "translation": "行",
+        "components": [
+          { "type": "root", "value": "√car", "meaning": "行走；修習；實踐" },
+          { "type": "suffix", "value": "-yā", "meaning": "陰性名詞語尾，表示行為、修行」" }
+        ]
+      },
+      {
+        "id": "s1-w6",
+        "devanagari": "चरन्",
+        "iast": "caran",
+        "translation": "時",
+        "components": [
+          { "type": "root", "value": "√car", "meaning": "行走；實踐」" },
+          { "type": "suffix", "value": "-an", "meaning": "現在主動分詞語尾" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sentence-2",
+    "source": "照見五蘊皆空",
+    "words": [
+      {
+        "id": "s2-w1",
+        "devanagari": "व्यवलोकयति",
+        "iast": "vyavalokayati",
+        "translation": "照見",
+        "components": [
+          { "type": "prefix", "value": "vi-", "meaning": "分析地；透徹地" },
+          { "type": "prefix", "value": "ava-", "meaning": "向下；深入地" },
+          { "type": "root", "value": "√lok", "meaning": "見；觀察」" },
+          { "type": "suffix", "value": "-ayati", "meaning": "使役動詞現在時第三人稱單數" }
+        ]
+      },
+      {
+        "id": "s2-w2",
+        "devanagari": "स्म",
+        "iast": "sma",
+        "translation": "（過去時助詞）",
+        "components": [
+          { "type": "particle", "value": "sma", "meaning": "過去時助詞，強調動作已完成" }
+        ]
+      },
+      {
+        "id": "s2-w3",
+        "devanagari": "पञ्चस्कन्धान्",
+        "iast": "pañcaskandhān",
+        "translation": "五蘊",
+        "components": [
+          { "type": "component", "value": "pañca", "meaning": "五（數詞）" },
+          { "type": "root", "value": "√skand", "meaning": "聚積；跳躍→組合" },
+          { "type": "suffix", "value": "-ān", "meaning": "陽性複數業格語尾" }
+        ]
+      },
+      {
+        "id": "s2-w4",
+        "devanagari": "स",
+        "iast": "sa",
+        "translation": "彼（他）",
+        "components": [
+          { "type": "pronoun", "value": "sa", "meaning": "他；彼（第三人稱陽性主格）" }
+        ]
+      },
+      {
+        "id": "s2-w5",
+        "devanagari": "स्वभावशून्यान्",
+        "iast": "svabhāvaśūnyān",
+        "translation": "自性皆空",
+        "components": [
+          { "type": "component", "value": "sva", "meaning": "自身的；本有的" },
+          { "type": "root", "value": "√bhū", "meaning": "存在；成為" },
+          { "type": "component", "value": "śūnya", "meaning": "空；零；虛空" },
+          { "type": "suffix", "value": "-ān", "meaning": "陽性複數業格語尾" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sentence-3",
+    "source": "色不異空，空不異色；色即是空，空即是色",
+    "words": [
+      {
+        "id": "s3-w1",
+        "devanagari": "रूपं",
+        "iast": "rūpaṃ",
+        "translation": "色",
+        "is_high_freq": true,
+        "components": [
+          { "type": "root", "value": "√rūp", "meaning": "形成；顯現形相", "note": "rūpa 是佛教五蘊之首，指一切有形物質現象。在《心經》中它作為空性論述的核心對象，象徵『可感知的現象界』。" },
+          { "type": "suffix", "value": "-a", "meaning": "中性名詞語尾" }
+        ]
+      },
+      {
+        "id": "s3-w2",
+        "devanagari": "शून्यता",
+        "iast": "śūnyatā",
+        "translation": "空性",
+        "is_high_freq": true,
+        "components": [
+          { "type": "root", "value": "√śvi", "meaning": "膨脹；中空→空", "note": "śūnyatā 是《心經》的哲學核心。字根描述物體內部中空的狀態，在大乘哲學中引申為一切法『無自性存在』的究竟實相。」" },
+          { "type": "suffix", "value": "-yatā", "meaning": "抽象名詞語尾，表示『…之性質』" }
+        ]
+      },
+      {
+        "id": "s3-w3",
+        "devanagari": "न पृथक्",
+        "iast": "na pṛthak",
+        "translation": "不異",
+        "components": [
+          { "type": "negation", "value": "na", "meaning": "不；非（否定詞）" },
+          { "type": "indeclinable", "value": "pṛthak", "meaning": "分離地；相異地" }
+        ]
+      },
+      {
+        "id": "s3-w4",
+        "devanagari": "रूपान्न",
+        "iast": "rūpān na",
+        "translation": "色（亦）非",
+        "components": [
+          { "type": "noun", "value": "rūpa", "meaning": "色；物質形相" },
+          { "type": "suffix", "value": "-āt", "meaning": "從格（離格）語尾，表示來源或分離" },
+          { "type": "negation", "value": "na", "meaning": "非；不" }
+        ]
+      },
+      {
+        "id": "s3-w5",
+        "devanagari": "शून्यतायाः",
+        "iast": "śūnyatāyāḥ",
+        "translation": "空性（之）",
+        "components": [
+          { "type": "component", "value": "śūnyatā", "meaning": "空性」" },
+          { "type": "suffix", "value": "-yāḥ", "meaning": "陰性單數屬格語尾，表示『…的』" }
+        ]
+      },
+      {
+        "id": "s3-w6",
+        "devanagari": "यद्रूपं",
+        "iast": "yad rūpaṃ",
+        "translation": "色即是",
+        "components": [
+          { "type": "pronoun", "value": "yad", "meaning": "凡是…；此（關係代詞）" },
+          { "type": "noun", "value": "rūpa", "meaning": "色；物質形相" }
+        ]
+      },
+      {
+        "id": "s3-w7",
+        "devanagari": "सा शून्यता",
+        "iast": "sā śūnyatā",
+        "translation": "即是空",
+        "components": [
+          { "type": "pronoun", "value": "sā", "meaning": "彼（陰性指示代詞）」" },
+          { "type": "component", "value": "śūnyatā", "meaning": "空性" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sentence-4",
+    "source": "是故空中無色，無受想行識；無眼耳鼻舌身意",
+    "words": [
+      {
+        "id": "s4-w1",
+        "devanagari": "तस्माच्छारिपुत्र",
+        "iast": "tasmāc chāriputra",
+        "translation": "是故，舍利子",
+        "components": [
+          { "type": "pronoun", "value": "tasmāt", "meaning": "因此；故（從格指示代詞）" },
+          { "type": "component", "value": "śāri", "meaning": "印度八哥鳥（舍利）" },
+          { "type": "component", "value": "putra", "meaning": "子；後代" }
+        ]
+      },
+      {
+        "id": "s4-w2",
+        "devanagari": "शून्यतायां",
+        "iast": "śūnyatāyāṃ",
+        "translation": "空性中",
+        "components": [
+          { "type": "component", "value": "śūnyatā", "meaning": "空性" },
+          { "type": "suffix", "value": "-yāṃ", "meaning": "陰性單數處格語尾，表示『在…之中』" }
+        ]
+      },
+      {
+        "id": "s4-w3",
+        "devanagari": "न रूपं",
+        "iast": "na rūpaṃ",
+        "translation": "無色",
+        "is_high_freq": true,
+        "components": [
+          { "type": "negation", "value": "na", "meaning": "無；非（否定詞）", "note": "na 是《心經》結構性核心，連用十餘次否定五蘊、六根、四諦，其哲學意涵非邏輯否定，而是指向「無自性」——法不可得，故曰「無」。" },
+          { "type": "noun", "value": "rūpa", "meaning": "色；物質形相" }
+        ]
+      },
+      {
+        "id": "s4-w4",
+        "devanagari": "न वेदना",
+        "iast": "na vedanā",
+        "translation": "無受",
+        "components": [
+          { "type": "negation", "value": "na", "meaning": "無；非" },
+          { "type": "root", "value": "√vid", "meaning": "感受；體驗；知曉" },
+          { "type": "suffix", "value": "-anā", "meaning": "陰性名詞語尾，表感受活動" }
+        ]
+      },
+      {
+        "id": "s4-w5",
+        "devanagari": "न संज्ञा",
+        "iast": "na saṃjñā",
+        "translation": "無想",
+        "components": [
+          { "type": "negation", "value": "na", "meaning": "無；非" },
+          { "type": "prefix", "value": "sam-", "meaning": "完整地；共同地" },
+          { "type": "root", "value": "√jñā", "meaning": "知曉；認識」" },
+          { "type": "suffix", "value": "-ā", "meaning": "陰性名詞語尾" }
+        ]
+      },
+      {
+        "id": "s4-w6",
+        "devanagari": "न संस्कारा",
+        "iast": "na saṃskārā",
+        "translation": "無行",
+        "components": [
+          { "type": "negation", "value": "na", "meaning": "無；非" },
+          { "type": "prefix", "value": "sam-", "meaning": "完整地；總和" },
+          { "type": "root", "value": "√kṛ", "meaning": "做；造作；形塑" },
+          { "type": "suffix", "value": "-āra", "meaning": "表行為結果的名詞語尾」" }
+        ]
+      },
+      {
+        "id": "s4-w7",
+        "devanagari": "न विज्ञानम्",
+        "iast": "na vijñānam",
+        "translation": "無識",
+        "components": [
+          { "type": "negation", "value": "na", "meaning": "無；非" },
+          { "type": "prefix", "value": "vi-", "meaning": "分別地；個別地" },
+          { "type": "root", "value": "√jñā", "meaning": "知曉；識別" },
+          { "type": "suffix", "value": "-ana", "meaning": "中性名詞語尾，表行為或其結果" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sentence-5",
+    "source": "無苦集滅道，無智亦無得",
+    "words": [
+      {
+        "id": "s5-w1",
+        "devanagari": "न दुःखं",
+        "iast": "na duḥkhaṃ",
+        "translation": "無苦",
+        "components": [
+          { "type": "negation", "value": "na", "meaning": "無；非" },
+          { "type": "prefix", "value": "duḥ-", "meaning": "惡；苦；難（否定前綴）" },
+          { "type": "root", "value": "√kha", "meaning": "空間；空洞（原指車軸孔，轉喻感受空間）", "note": "duḥkha 與 sukha 對照：su=好，duḥ=壞，kha=空間。字根象徵車輪轉動的體驗，苦樂皆由感受空間的品質決定。" }
+        ]
+      },
+      {
+        "id": "s5-w2",
+        "devanagari": "न समुदयो",
+        "iast": "na samudayo",
+        "translation": "無集",
+        "components": [
+          { "type": "negation", "value": "na", "meaning": "無；非" },
+          { "type": "prefix", "value": "sam-", "meaning": "共同；完全」" },
+          { "type": "prefix", "value": "ud-", "meaning": "向上；出現" },
+          { "type": "root", "value": "√i", "meaning": "去；流向；生起" }
+        ]
+      },
+      {
+        "id": "s5-w3",
+        "devanagari": "न निरोधो",
+        "iast": "na nirodho",
+        "translation": "無滅",
+        "components": [
+          { "type": "negation", "value": "na", "meaning": "無；非" },
+          { "type": "prefix", "value": "ni-", "meaning": "向下；完全地」" },
+          { "type": "root", "value": "√rudh", "meaning": "阻止；封閉；滅止」" }
+        ]
+      },
+      {
+        "id": "s5-w4",
+        "devanagari": "न मार्गो",
+        "iast": "na mārgo",
+        "translation": "無道",
+        "components": [
+          { "type": "negation", "value": "na", "meaning": "無；非" },
+          { "type": "root", "value": "√mṛg", "meaning": "尋找；追蹤；探求之路" }
+        ]
+      },
+      {
+        "id": "s5-w5",
+        "devanagari": "न ज्ञानं",
+        "iast": "na jñānaṃ",
+        "translation": "無智",
+        "components": [
+          { "type": "negation", "value": "na", "meaning": "無；非" },
+          { "type": "root", "value": "√jñā", "meaning": "知曉；認識」" },
+          { "type": "suffix", "value": "-ana", "meaning": "中性名詞語尾」" }
+        ]
+      },
+      {
+        "id": "s5-w6",
+        "devanagari": "न प्राप्तिः",
+        "iast": "na prāptiḥ",
+        "translation": "無得",
+        "components": [
+          { "type": "negation", "value": "na", "meaning": "無；非" },
+          { "type": "prefix", "value": "pra-", "meaning": "向前；完全地" },
+          { "type": "root", "value": "√āp", "meaning": "得到；到達；獲取" },
+          { "type": "suffix", "value": "-ti", "meaning": "陰性抽象名詞語尾」" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sentence-6",
+    "source": "揭諦揭諦，波羅揭諦，波羅僧揭諦，菩提薩婆訶",
+    "words": [
+      {
+        "id": "s6-w1",
+        "devanagari": "हृदयं",
+        "iast": "hṛdayaṃ",
+        "translation": "心（心經之心）",
+        "is_high_freq": true,
+        "components": [
+          { "type": "root", "value": "√hṛd", "meaning": "心臟；核心；精髓", "note": "hṛdaya 是本經標題之字，意指『精要』與『核心』。此字根源於印歐語系的 *kerd-（心），亦是英文 heart 之遠親，象徵整部般若教法的精義所在。" },
+          { "type": "suffix", "value": "-aya", "meaning": "形成抽象名詞的語尾，意為『屬於心者』" }
+        ]
+      },
+      {
+        "id": "s6-w2",
+        "devanagari": "गते गते",
+        "iast": "gate gate",
+        "translation": "揭諦揭諦（去啊，去啊）",
+        "components": [
+          { "type": "root", "value": "√gam", "meaning": "去；行走；前進」" },
+          { "type": "suffix", "value": "-te", "meaning": "女性呼格過去被動分詞，呼喚『已前往者』" }
+        ]
+      },
+      {
+        "id": "s6-w3",
+        "devanagari": "पारगते",
+        "iast": "pāragate",
+        "translation": "波羅揭諦（到彼岸者）",
+        "components": [
+          { "type": "component", "value": "pāra", "meaning": "彼岸；超越處" },
+          { "type": "root", "value": "√gam", "meaning": "去；渡越」" },
+          { "type": "suffix", "value": "-te", "meaning": "呼格分詞語尾" }
+        ]
+      },
+      {
+        "id": "s6-w4",
+        "devanagari": "पारसंगते",
+        "iast": "pārasaṃgate",
+        "translation": "波羅僧揭諦（眾人皆到彼岸）",
+        "components": [
+          { "type": "component", "value": "pāra", "meaning": "彼岸」" },
+          { "type": "prefix", "value": "sam-", "meaning": "共同地；全體地」" },
+          { "type": "root", "value": "√gam", "meaning": "去；渡越" },
+          { "type": "suffix", "value": "-te", "meaning": "呼格分詞語尾" }
+        ]
+      },
+      {
+        "id": "s6-w5",
+        "devanagari": "बोधि",
+        "iast": "bodhi",
+        "translation": "菩提（覺悟）",
+        "components": [
+          { "type": "root", "value": "√budh", "meaning": "覺醒；了知；開悟" },
+          { "type": "suffix", "value": "-i", "meaning": "陰性名詞語尾，形成覺悟義」" }
+        ]
+      },
+      {
+        "id": "s6-w6",
+        "devanagari": "स्वाहा",
+        "iast": "svāhā",
+        "translation": "薩婆訶（吉祥成就）",
+        "components": [
+          { "type": "component", "value": "su-", "meaning": "善；吉祥」" },
+          { "type": "root", "value": "√hā", "meaning": "奉獻；供養；放下」" },
+          { "type": "particle", "value": "svāhā", "meaning": "吉祥！成就！（祭祀咒語的圓滿語）" }
+        ]
+      }
+    ]
+  }
+]
