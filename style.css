@@ -48,6 +48,28 @@ header h1 {
 .sutra-reader {
   flex: 1;
   display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+/* === Sentence Group === */
+.sentence-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sentence-source {
+  font-size: 0.72rem;
+  font-style: italic;
+  color: #bbb;
+  letter-spacing: 0.02em;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #E0DEC8;
+}
+
+.sentence-words {
+  display: flex;
   flex-wrap: wrap;
   gap: 20px;
   align-items: flex-start;
@@ -201,6 +223,40 @@ header h1 {
   line-height: 1.5;
 }
 
+/* === Sandhi Note === */
+.sandhi-note {
+  margin-top: 0.6rem;
+  padding: 0.5rem 0.7rem;
+  background: #F5F0E0;
+  border-left: 2px solid #C0A080;
+  border-radius: 0 4px 4px 0;
+  font-size: 0.78rem;
+  color: #888;
+  line-height: 1.5;
+}
+
+.sandhi-label {
+  display: inline-block;
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #C0A080;
+  margin-right: 0.4rem;
+}
+
+/* === Sandhi indicator dot on word block === */
+.word-block.has-sandhi::after {
+  content: '';
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #C0A080;
+  opacity: 0.6;
+}
+
 /* === Responsive — mobile === */
 @media (max-width: 768px) {
   body {
@@ -225,5 +281,49 @@ header h1 {
     overflow-y: auto;
     scroll-behavior: smooth;
     -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* === Header Controls === */
+.header-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.ctrl-btn {
+  font-family: Georgia, serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  color: #8B0000;
+  background: transparent;
+  border: 1px solid #C0A080;
+  border-radius: 4px;
+  padding: 0.3rem 0.75rem;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.ctrl-btn:hover {
+  background: #8B0000;
+  color: #F5F5DC;
+  border-color: #8B0000;
+}
+
+/* === Print / Save as PDF === */
+@media print {
+  .header-controls { display: none; }
+
+  body { padding: 1rem; background: #fff; }
+
+  .app-layout { display: block; }
+
+  .analysis-panel {
+    position: static;
+    width: 100%;
+    margin-top: 2rem;
+    box-shadow: none;
+    border: 1px solid #ccc;
   }
 }

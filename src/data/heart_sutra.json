@@ -1,442 +1,3415 @@
 [
   {
+    "id": "sentence-0",
+    "source": "Om namo Bhagavatyai Arya-Prajnaparamitayai!",
+    "words": [
+      {
+        "id": "s0-w1",
+        "devanagari": "ॐ",
+        "iast": "oṃ",
+        "translation": "Om (sacred invocation)",
+        "components": [
+          {
+            "type": "particle",
+            "value": "oṃ",
+            "meaning": "The primordial sacred syllable opening Buddhist and Hindu texts. Phonologically the fusion of a + u + m, symbolizing creation, sustaining, and dissolution. Functions as an invocatory address before a devotional salutation.",
+            "meaning_zh": "原初聖音節；a+u+m之融合，象徵創生、維持、解消"
+          }
+        ],
+        "translation_zh": "唵（神聖音節）"
+      },
+      {
+        "id": "s0-w2",
+        "devanagari": "नमो",
+        "iast": "namo",
+        "translation": "homage to, salutation to",
+        "sandhi_note": "namaḥ → namo: visarga sandhi — final -aḥ before voiced bh- becomes -o",
+        "components": [
+          {
+            "type": "root",
+            "value": "√nam",
+            "meaning": "to bow, to bend toward, to salute; connotes reverential, total submission before the object of refuge",
+            "meaning_zh": "頂禮、敬禮"
+          },
+          {
+            "type": "suffix",
+            "value": "-as",
+            "meaning": "neuter s-stem noun suffix forming namas ‘reverence, obeisance, homage’",
+            "meaning_zh": "形成namas（敬禮）的s幹名詞後綴"
+          },
+          {
+            "type": "suffix",
+            "value": "-aḥ → -o (visarga sandhi)",
+            "meaning": "Nominative singular neuter, frozen adverbially as an indeclinable dative-accusative idiom ‘homage-to’; visarga -aḥ before voiced bh- is replaced by -o",
+            "meaning_zh": "連聲：aḥ在有聲音前變o"
+          }
+        ],
+        "translation_zh": "皈依、頂禮"
+      },
+      {
+        "id": "s0-w3",
+        "devanagari": "भगवत्यै",
+        "iast": "bhagavatyai",
+        "translation": "to the Blessed Lady",
+        "components": [
+          {
+            "type": "root",
+            "value": "√bhaj",
+            "meaning": "to share, to enjoy, to be devoted to; implies partaking of divine fortune and grace",
+            "meaning_zh": "享受、信奉；含神聖福德之義"
+          },
+          {
+            "type": "component",
+            "value": "bhaga",
+            "meaning": "fortune, divine majesty; the six marks of lordship: wealth, dharma, glory, beauty, knowledge, renunciation",
+            "meaning_zh": "福德、神聖威嚴；六種主宰特質"
+          },
+          {
+            "type": "suffix",
+            "value": "-vat",
+            "meaning": "possessive taddhita suffix ‘possessing, endowed with’; forms bhagavat ‘the Blessed One’",
+            "meaning_zh": "領屬後綴：具有……者"
+          },
+          {
+            "type": "suffix",
+            "value": "-ī",
+            "meaning": "feminizing suffix: bhagavatī ‘the Blessed Lady, the Adorable One in her feminine aspect’",
+            "meaning_zh": "陰性後綴：薄伽梵女"
+          },
+          {
+            "type": "suffix",
+            "value": "-yai",
+            "meaning": "Feminine dative singular ending: ‘to / for’; marks the recipient of the homage",
+            "meaning_zh": "陰性與格：向……"
+          }
+        ],
+        "translation_zh": "薄伽梵女（佛母）"
+      },
+      {
+        "id": "s0-w4",
+        "devanagari": "आर्यप्रज्ञापारमितायै",
+        "iast": "ārya-prajñāpāramitāyai",
+        "translation": "to the Noble Perfection of Wisdom",
+        "is_high_freq": true,
+        "components": [
+          {
+            "type": "prefix",
+            "value": "ārya-",
+            "meaning": "noble, excellent, honorable; karmadhāraya qualifier marking the entire compound as venerable; literally ‘the noble one who is the Perfection of Wisdom’",
+            "meaning_zh": "聖、尊貴的"
+          },
+          {
+            "type": "prefix",
+            "value": "pra-",
+            "meaning": "intensifying verbal prefix: forward, forth, completely; sharpens the root toward mastery and total clarity",
+            "meaning_zh": "強化前綴：向前、完全"
+          },
+          {
+            "type": "root",
+            "value": "√jñā",
+            "meaning": "to know; non-dual, direct experiential insight rather than conceptual or discursive knowledge",
+            "note": "prajñā is the central faculty of the Heart Sutra: not analytical reasoning but direct, luminous perception of śūnyatā. The root √jñā reappears in jñāna, vijñāna, and ajñāna throughout the sutra.",
+            "meaning_zh": "知；直接智慧性認識"
+          },
+          {
+            "type": "component",
+            "value": "prajñā",
+            "meaning": "wisdom, insight, discernment; the penetrating intelligence that perceives emptiness (śūnyatā) directly; feminine ā-stem",
+            "meaning_zh": "般若、智慧"
+          },
+          {
+            "type": "root",
+            "value": "√pāra",
+            "meaning": "the farther bank, the other shore; transcendence beyond saṃsāra",
+            "meaning_zh": "彼岸、超越"
+          },
+          {
+            "type": "suffix",
+            "value": "-ita",
+            "meaning": "past passive participle suffix: ‘gone to, having reached, arrived at’",
+            "meaning_zh": "過去被動分詞後綴：已抵達"
+          },
+          {
+            "type": "suffix",
+            "value": "-ā (f.)",
+            "meaning": "feminine ā-stem noun-forming suffix; with -ita produces pāramitā ‘perfection, that which has arrived at the other shore’",
+            "meaning_zh": "陰性後綴：形成波羅蜜多"
+          },
+          {
+            "type": "component",
+            "value": "pāramitā",
+            "meaning": "perfection, transcendence; the six Mahāyāna perfections: dāna, śīla, kṣānti, vīrya, dhyāna, prajñā",
+            "meaning_zh": "波羅蜜多；到達彼岸的圓滿"
+          },
+          {
+            "type": "suffix",
+            "value": "-yai",
+            "meaning": "Feminine dative singular ending: ‘to / for the Noble Perfection of Wisdom’; the sutra pays homage to prajñāpāramitā as a living, feminine, divine presence",
+            "meaning_zh": "陰性與格：向……"
+          }
+        ],
+        "translation_zh": "聖般若波羅蜜多"
+      }
+    ]
+  },
+  {
     "id": "sentence-1",
-    "source": "觀自在菩薩行深般若波羅蜜多時",
+    "source": "Arya-Avalokitesvaro bodhisattvo gambhiram prajnaparamitacaryam caramano vyavalokayati sma: panca-skandhas tams ca svabhavasunyan pasyati sma.",
     "words": [
       {
         "id": "s1-w1",
         "devanagari": "आर्यावलोकितेश्वरो",
         "iast": "āryāvalokiteśvaro",
-        "translation": "觀自在",
+        "translation": "the noble Avalokiteśvara",
+        "sandhi_note": "āryāvalokiteśvaraḥ → āryāvalokiteśvaro: visarga sandhi — -aḥ before voiced b- becomes -o",
+        "is_high_freq": true,
         "components": [
-          { "type": "prefix", "value": "ārya", "meaning": "高貴的；聖者" },
-          { "type": "prefix", "value": "ava", "meaning": "向下；朝向" },
-          { "type": "root", "value": "√lok", "meaning": "見；觀察" },
-          { "type": "suffix", "value": "-ita", "meaning": "過去被動分詞語尾" },
-          { "type": "component", "value": "īśvara", "meaning": "自在者；主宰者" }
-        ]
+          {
+            "type": "prefix",
+            "value": "ārya-",
+            "meaning": "noble, venerable; honorific prefix for spiritually realized beings who have directly perceived emptiness",
+            "note": "ārya- marks this bodhisattva as an ārya-pudgala: a being who has entered the stream of direct insight and transcended ordinary conceptual consciousness.",
+            "meaning_zh": "聖、尊貴"
+          },
+          {
+            "type": "prefix",
+            "value": "ava-",
+            "meaning": "down, downward, toward; directional prefix indicating compassionate attention directed downward toward suffering beings",
+            "meaning_zh": "向下、觀察"
+          },
+          {
+            "type": "root",
+            "value": "√lok",
+            "meaning": "to see, to observe, to look at; here implies luminous, compassionate witnessing",
+            "meaning_zh": "觀看、覺察"
+          },
+          {
+            "type": "suffix",
+            "value": "-ita",
+            "meaning": "past passive participle suffix: ‘that which has been looked upon / the one who perceives’",
+            "meaning_zh": "觀、觀察"
+          },
+          {
+            "type": "component",
+            "value": "īśvara",
+            "meaning": "lord, master, sovereign; from √īś ‘to have power over, to rule’; one who possesses absolute freedom and mastery",
+            "meaning_zh": "自在、主宰"
+          },
+          {
+            "type": "suffix",
+            "value": "-aḥ → -o (visarga sandhi)",
+            "meaning": "Masculine nominative singular; grammatical subject of vyavalokayati and paśyati; -aḥ becomes -o before voiced b- by visarga sandhi",
+            "meaning_zh": "自在、主宰者"
+          }
+        ],
+        "translation_zh": "聖觀自在（菩薩）"
       },
       {
         "id": "s1-w2",
         "devanagari": "बोधिसत्त्वो",
         "iast": "bodhisattvo",
-        "translation": "菩薩",
+        "translation": "the bodhisattva",
+        "sandhi_note": "bodhisattvaḥ → bodhisattvo: visarga sandhi — -aḥ before voiced g- becomes -o",
         "components": [
-          { "type": "root", "value": "√budh", "meaning": "覺悟；了知" },
-          { "type": "suffix", "value": "-i", "meaning": "名詞化語尾，形成bodhi」」" },
-          { "type": "component", "value": "sattva", "meaning": "有情眾生；本質存在" }
-        ]
+          {
+            "type": "root",
+            "value": "√budh",
+            "meaning": "to awaken, to know, to become aware; the foundational root of both buddha and bodhi",
+            "meaning_zh": "覺悟、知"
+          },
+          {
+            "type": "suffix",
+            "value": "-i",
+            "meaning": "thematic vowel suffix forming the noun bodhi ‘awakening, enlightenment’",
+            "meaning_zh": "菩提、覺悟"
+          },
+          {
+            "type": "component",
+            "value": "bodhi",
+            "meaning": "awakening, enlightenment; complete, irreversible insight into the nature of reality; the goal and orientation of the bodhisattva path",
+            "meaning_zh": "存在；sattva=有情"
+          },
+          {
+            "type": "root",
+            "value": "√as",
+            "meaning": "to be, to exist; the fundamental existential root underlying sattva",
+            "meaning_zh": "薩埵、有情眾生"
+          },
+          {
+            "type": "suffix",
+            "value": "-tva",
+            "meaning": "abstract noun suffix forming sattva ‘being, existence, beingness’",
+            "meaning_zh": "連聲：aḥ→o"
+          },
+          {
+            "type": "component",
+            "value": "sattva",
+            "meaning": "being, creature, living entity; a bodhisattva is ‘one whose being is entirely oriented toward awakening’"
+          },
+          {
+            "type": "suffix",
+            "value": "-aḥ → -o (visarga sandhi)",
+            "meaning": "Masculine nominative singular in apposition to āryāvalokiteśvaraḥ; -aḥ becomes -o before voiced g- by visarga sandhi"
+          }
+        ],
+        "translation_zh": "菩薩"
       },
       {
         "id": "s1-w3",
         "devanagari": "गम्भीरां",
         "iast": "gambhīrāṃ",
-        "translation": "深",
+        "translation": "profound, deep",
         "components": [
-          { "type": "noun", "value": "gambhīra", "meaning": "深邃的；甚深的" },
-          { "type": "suffix", "value": "-ām", "meaning": "陰性單數業格語尾" }
-        ]
+          {
+            "type": "root",
+            "value": "√gambh",
+            "meaning": "depth, profundity; a root conveying unfathomable depth, related to bottomless water and the depths of the mind",
+            "meaning_zh": "深、深廣"
+          },
+          {
+            "type": "suffix",
+            "value": "-īra",
+            "meaning": "adjectival suffix forming gambhīra ‘deep, profound, hard to fathom’",
+            "meaning_zh": "形容詞後綴"
+          },
+          {
+            "type": "suffix",
+            "value": "-ām",
+            "meaning": "Feminine accusative singular ending; agrees with caryāṃ in prajñāpāramitācaryāṃ, attributing depth to the practice",
+            "meaning_zh": "陰性賓格"
+          }
+        ],
+        "translation_zh": "甚深"
       },
       {
         "id": "s1-w4",
-        "devanagari": "प्रज्ञापारमितां",
-        "iast": "prajñāpāramitāṃ",
-        "translation": "般若波羅蜜多",
+        "devanagari": "प्रज्ञापारमिताचर्यां",
+        "iast": "prajñāpāramitācaryāṃ",
+        "translation": "the practice of the Perfection of Wisdom",
         "is_high_freq": true,
         "components": [
-          { "type": "prefix", "value": "pra-", "meaning": "向前；超越" },
-          { "type": "root", "value": "√jñā", "meaning": "知曉；認識", "note": "此字根貫穿整部《心經》，代表超越分別意識的直觀智慧，非一般認知之『知』。" },
-          { "type": "component", "value": "pāramitā", "meaning": "到彼岸；圓滿波羅蜜" },
-          { "type": "root", "value": "√pāra", "meaning": "彼岸；超越之岸", "note": "象徵從生死此岸渡至涅槃彼岸，是大乘修行的核心意象。" },
-          { "type": "suffix", "value": "-itā", "meaning": "已到達…的狀態（名詞化）" }
-        ]
+          {
+            "type": "prefix",
+            "value": "pra-",
+            "meaning": "intensifying prefix: forward, forth, completely",
+            "meaning_zh": "般若波羅蜜多"
+          },
+          {
+            "type": "root",
+            "value": "√jñā",
+            "meaning": "to know; non-dual, direct experiential insight",
+            "note": "prajñā is the cognitive core of the Heart Sutra: direct, non-conceptual insight into śūnyatā that constitutes the Perfection of Wisdom.",
+            "meaning_zh": "行、修行"
+          },
+          {
+            "type": "component",
+            "value": "prajñā",
+            "meaning": "wisdom, insight; feminine ā-stem noun; first member of the compound",
+            "meaning_zh": "行為名詞後綴"
+          },
+          {
+            "type": "root",
+            "value": "√pāra",
+            "meaning": "the farther shore, the beyond, transcendence",
+            "meaning_zh": "行、修行"
+          },
+          {
+            "type": "suffix",
+            "value": "-ita + -ā",
+            "meaning": "past passive participle suffix + feminine ā-stem producing pāramitā ‘perfection, having arrived at the other shore’",
+            "meaning_zh": "陰性賓格"
+          },
+          {
+            "type": "component",
+            "value": "pāramitā",
+            "meaning": "perfection; middle member of the compound; the sixth and culminating pāramitā"
+          },
+          {
+            "type": "root",
+            "value": "√car",
+            "meaning": "to move, to walk, to practice; implies active, sustained lived engagement rather than theoretical study"
+          },
+          {
+            "type": "suffix",
+            "value": "-yā",
+            "meaning": "feminine ā-stem noun suffix forming caryā ‘practice, conduct, mode of proceeding’"
+          },
+          {
+            "type": "component",
+            "value": "caryā",
+            "meaning": "practice, conduct, the active living-out of a teaching; final member: ‘the practice-conduct of the Perfection-of-Wisdom’"
+          },
+          {
+            "type": "suffix",
+            "value": "-ām",
+            "meaning": "Feminine accusative singular; object of caramāṇaḥ ‘while practicing [this practice]’"
+          }
+        ],
+        "translation_zh": "般若波羅蜜多行"
       },
       {
         "id": "s1-w5",
-        "devanagari": "चर्यां",
-        "iast": "caryāṃ",
-        "translation": "行",
+        "devanagari": "चरमाणो",
+        "iast": "caramāṇo",
+        "translation": "while practicing, while engaged in",
+        "sandhi_note": "caramāṇaḥ → caramāṇo: visarga sandhi — -aḥ before voiced v- becomes -o",
         "components": [
-          { "type": "root", "value": "√car", "meaning": "行走；修習；實踐" },
-          { "type": "suffix", "value": "-yā", "meaning": "陰性名詞語尾，表示行為、修行」" }
-        ]
+          {
+            "type": "root",
+            "value": "√car",
+            "meaning": "to move, to walk, to practice; implies sustained, active engagement in a practice",
+            "meaning_zh": "行進、修行"
+          },
+          {
+            "type": "suffix",
+            "value": "-māṇa",
+            "meaning": "ātmanepada (middle voice) present participle suffix: ‘one who is [reflexively/for themselves] doing’; emphasizes the practice transforms the practitioner",
+            "meaning_zh": "現在中間語態分詞"
+          },
+          {
+            "type": "suffix",
+            "value": "-aḥ → -o (visarga sandhi)",
+            "meaning": "Masculine nominative singular; concord participle agreeing with āryāvalokiteśvaraḥ; -aḥ becomes -o before voiced v- by visarga sandhi",
+            "meaning_zh": "連聲：aḥ→o"
+          }
+        ],
+        "translation_zh": "行（修行中）"
       },
       {
         "id": "s1-w6",
-        "devanagari": "चरन्",
-        "iast": "caran",
-        "translation": "時",
+        "devanagari": "व्यवलोकयति",
+        "iast": "vyavalokayati",
+        "translation": "beholds, surveys, illuminates clearly",
         "components": [
-          { "type": "root", "value": "√car", "meaning": "行走；實踐」" },
-          { "type": "suffix", "value": "-an", "meaning": "現在主動分詞語尾" }
-        ]
+          {
+            "type": "prefix",
+            "value": "vi-",
+            "meaning": "apart, distinctly, with discernment; implies penetrating, analytical observation that sees things as they are",
+            "meaning_zh": "分別地、各處"
+          },
+          {
+            "type": "prefix",
+            "value": "ava-",
+            "meaning": "down, toward; directional prefix indicating the compassionate gaze directed downward to survey suffering",
+            "meaning_zh": "向下觀察"
+          },
+          {
+            "type": "root",
+            "value": "√lok",
+            "meaning": "to see, to observe, to perceive",
+            "meaning_zh": "觀、見"
+          },
+          {
+            "type": "suffix",
+            "value": "-aya-",
+            "meaning": "causative / 10th-class verbal suffix: ‘to cause to be seen, to illuminate, to make clearly visible’",
+            "meaning_zh": "使役語態詞幹"
+          },
+          {
+            "type": "suffix",
+            "value": "-ti",
+            "meaning": "Third person singular active present indicative: ‘he/she/it [does]’; with sma converts to past narrative",
+            "meaning_zh": "第三人稱單數現在式"
+          }
+        ],
+        "translation_zh": "照見、觀察"
+      },
+      {
+        "id": "s1-w7",
+        "devanagari": "स्म",
+        "iast": "sma",
+        "translation": "(past narrative particle)",
+        "components": [
+          {
+            "type": "particle",
+            "value": "sma",
+            "meaning": "Epic Sanskrit particle converting a present-tense verb to past habitual / narrative: with vyavalokayati: ‘was beholding, did survey, illuminated’",
+            "note": "sma is a distinctive feature of Buddhist Hybrid Sanskrit (BHS) narrative style inherited from Epic Sanskrit. It creates a past-tense reading without altering verbal morphology, and appears twice in this sentence.",
+            "meaning_zh": "過去時助詞"
+          }
+        ],
+        "translation_zh": "（過去時助詞）"
+      },
+      {
+        "id": "s1-w8",
+        "devanagari": "पञ्चस्कन्धास्",
+        "iast": "pañcaskandhās",
+        "translation": "the five aggregates (skandhas)",
+        "sandhi_note": "pañcaskandhāḥ → pañcaskandhās: visarga sandhi — -aḥ before voiceless t- becomes -as",
+        "components": [
+          {
+            "type": "component",
+            "value": "pañca",
+            "meaning": "five; cardinal numeral; from Proto-Indo-European *penkwe, cognate with Greek penta- and Latin quinque",
+            "meaning_zh": "五"
+          },
+          {
+            "type": "root",
+            "value": "√skand",
+            "meaning": "to jump, to leap, to accumulate; implies heaping or aggregating together",
+            "meaning_zh": "跳躍、積聚"
+          },
+          {
+            "type": "suffix",
+            "value": "-ha",
+            "meaning": "nominal suffix forming skandha ‘heap, bundle, aggregate, group’",
+            "meaning_zh": "蘊、聚合"
+          },
+          {
+            "type": "component",
+            "value": "skandha",
+            "meaning": "aggregate, heap; the five constituents of a person: rūpa (form), vedanā (sensation), saṃjñā (perception), saṃskāra (mental formations), vijñāna (consciousness)",
+            "note": "The five skandhas are the Buddhist analysis of what a ‘person’ is. The Heart Sutra’s central claim: all five are completely empty of inherent, self-existing nature (svabhāvaśūnya).",
+            "meaning_zh": "陽性主格複數"
+          },
+          {
+            "type": "suffix",
+            "value": "-āḥ → -ās (visarga sandhi)",
+            "meaning": "Masculine nominative plural; grammatical subject of paśyati; -āḥ before voiceless t- becomes -ās"
+          }
+        ],
+        "translation_zh": "五蘊"
+      },
+      {
+        "id": "s1-w9",
+        "devanagari": "तांश्",
+        "iast": "tāṃś",
+        "translation": "those, them",
+        "sandhi_note": "tān + ca → tāṃś ca: dental -n before palatal c- undergoes nasal assimilation: -n + c- → -ṃś + c-",
+        "components": [
+          {
+            "type": "pronoun",
+            "value": "tad",
+            "meaning": "that, those; third-person demonstrative pronoun base; refers back to pañcaskandhān",
+            "meaning_zh": "彼、那"
+          },
+          {
+            "type": "suffix",
+            "value": "-ān → -āṃś (sandhi)",
+            "meaning": "Masculine accusative plural: ‘those [five aggregates]’; -ān before palatal c- becomes -āṃś by nasal + palatal sandhi",
+            "meaning_zh": "陽性賓格複數（連聲）"
+          }
+        ],
+        "translation_zh": "彼等（連接詞）"
+      },
+      {
+        "id": "s1-w10",
+        "devanagari": "च",
+        "iast": "ca",
+        "translation": "and, also, even",
+        "components": [
+          {
+            "type": "particle",
+            "value": "ca",
+            "meaning": "enclitic conjunction ‘and, also, even’; postpositive — follows the word it connects; here reinforces that the five aggregates, all of them, are what is seen as empty",
+            "meaning_zh": "且、和、亦"
+          }
+        ],
+        "translation_zh": "且、亦"
+      },
+      {
+        "id": "s1-w11",
+        "devanagari": "स्वभावशून्यान्",
+        "iast": "svabhāvaśūnyān",
+        "translation": "empty of inherent nature, devoid of self-existence",
+        "is_high_freq": true,
+        "components": [
+          {
+            "type": "component",
+            "value": "sva",
+            "meaning": "self, own; reflexive possessive prefix: something intrinsic or belonging to the thing itself",
+            "meaning_zh": "自、本身的"
+          },
+          {
+            "type": "root",
+            "value": "√bhū",
+            "meaning": "to be, to become, to exist; the most fundamental root of existence in Sanskrit",
+            "meaning_zh": "存在"
+          },
+          {
+            "type": "suffix",
+            "value": "-āva",
+            "meaning": "nominal suffix forming bhāva ‘state of being, nature, essence’",
+            "meaning_zh": "存在狀態、本性"
+          },
+          {
+            "type": "component",
+            "value": "svabhāva",
+            "meaning": "own-nature, inherent nature, self-existence; the intrinsic essence that makes a thing what it is, existing independently from its own side",
+            "note": "svabhāva is the philosophical target of the Heart Sutra’s emptiness teaching. Nāgārjuna’s Madhyamaka argues no dharma possesses svabhāva: all phenomena are dependently originated (pratītyasamutpāda) and thus svabhāvaśūnya.",
+            "meaning_zh": "自性、本質"
+          },
+          {
+            "type": "root",
+            "value": "√śvi",
+            "meaning": "to swell, to be hollow; the root underlying śūnya ‘empty, zero, void’",
+            "meaning_zh": "膨脹中空"
+          },
+          {
+            "type": "suffix",
+            "value": "-ya",
+            "meaning": "adjectival suffix forming śūnya ‘empty, devoid of, vacant, zero’",
+            "meaning_zh": "形容後綴：空的"
+          },
+          {
+            "type": "component",
+            "value": "śūnya",
+            "meaning": "empty, void; lacking inherent, independent, self-existing being; not nihilistically ‘nothing’ but relationally ‘not independently self-standing’",
+            "meaning_zh": "空"
+          },
+          {
+            "type": "suffix",
+            "value": "-ān",
+            "meaning": "Masculine accusative plural; predicative attribute agreeing with tāṃś (pañcaskandhān): ‘those five aggregates as empty of inherent nature’",
+            "meaning_zh": "陽性賓格複數"
+          }
+        ],
+        "translation_zh": "自性空"
+      },
+      {
+        "id": "s1-w12",
+        "devanagari": "पश्यति",
+        "iast": "paśyati",
+        "translation": "sees, perceives directly",
+        "components": [
+          {
+            "type": "root",
+            "value": "√dŕś",
+            "meaning": "to see, to perceive; the underlying root of seeing in Sanskrit; suppletive in the present tense with the stem paśya-",
+            "note": "Sanskrit uses two suppletive stems: √dŕś in past and causative forms (dadarśa, darśana); the present tense uses paśya- (from a different PIE root, cognate with Greek opsis). Together they cover the full paradigm of seeing.",
+            "meaning_zh": "見、觀"
+          },
+          {
+            "type": "suffix",
+            "value": "-ya-",
+            "meaning": "4th-class (div-class) present stem formant: the root takes the present base paśya-",
+            "meaning_zh": "第三人稱單數現在式"
+          },
+          {
+            "type": "suffix",
+            "value": "-ti",
+            "meaning": "Third person singular active present indicative: ‘he/she/it sees’; with sma converts to ‘did see, perceived’"
+          }
+        ],
+        "translation_zh": "見、觀"
+      },
+      {
+        "id": "s1-w13",
+        "devanagari": "स्म",
+        "iast": "sma",
+        "translation": "(past narrative particle)",
+        "components": [
+          {
+            "type": "particle",
+            "value": "sma",
+            "meaning": "Past narrative particle (second occurrence); converts paśyati to ‘did see, was perceiving’; the double use with vyavalokayati and paśyati confirms both verbs describe a completed historical vision — Avalokiteśvara’s past realization that becomes the teaching of the sutra",
+            "meaning_zh": "過去式助詞（第二次）"
+          }
+        ],
+        "translation_zh": "（曾、已）"
       }
     ]
   },
   {
     "id": "sentence-2",
-    "source": "照見五蘊皆空",
+    "source": "Iha Sariputra rupam sunyata sunyataiva rupam, rupan na prithak sunyata sunyataya na prithag rupam, yad rupam sa sunyata ya sunyata tad rupam; evam eva vedana-samjna-samskara-vijnanam.",
     "words": [
       {
         "id": "s2-w1",
-        "devanagari": "व्यवलोकयति",
-        "iast": "vyavalokayati",
-        "translation": "照見",
+        "devanagari": "इह",
+        "iast": "iha",
+        "translation": "here, in this [teaching]",
         "components": [
-          { "type": "prefix", "value": "vi-", "meaning": "分析地；透徹地" },
-          { "type": "prefix", "value": "ava-", "meaning": "向下；深入地" },
-          { "type": "root", "value": "√lok", "meaning": "見；觀察」" },
-          { "type": "suffix", "value": "-ayati", "meaning": "使役動詞現在時第三人稱單數" }
-        ]
+          {
+            "type": "indeclinable",
+            "value": "iha",
+            "meaning": "adverb of place: here, in this context; in Buddhist sutra usage it marks the shift from narrative frame to direct doctrinal instruction addressed to the named interlocutor",
+            "meaning_zh": "此處、於此教義中"
+          }
+        ],
+        "translation_zh": "此處、於此"
       },
       {
         "id": "s2-w2",
-        "devanagari": "स्म",
-        "iast": "sma",
-        "translation": "（過去時助詞）",
+        "devanagari": "शारिपुत्र",
+        "iast": "śāriputra",
+        "translation": "Śāriputra (disciple addressed)",
         "components": [
-          { "type": "particle", "value": "sma", "meaning": "過去時助詞，強調動作已完成" }
-        ]
+          {
+            "type": "component",
+            "value": "śāri",
+            "meaning": "the Indian myna bird (Gracula religiosa); also the name of his mother Śārikā; the bird is emblematic of sharp eloquence and intelligence",
+            "meaning_zh": "鷯哥鳥；其母舍利"
+          },
+          {
+            "type": "component",
+            "value": "putra",
+            "meaning": "son, offspring; from √pu 'to beget, to purify'; putra literally means 'he who rescues his father from a certain hell (put)' in Sanskrit etymology, though linguistically it derives from √pu",
+            "meaning_zh": "子"
+          },
+          {
+            "type": "noun",
+            "value": "śāriputra",
+            "meaning": "son of Śāri; foremost disciple of the Buddha, renowned as first in wisdom (prajñā); the sutra is addressed to him because he embodies the faculty being discussed",
+            "note": "Śāriputra appears here as a student, not a teacher — a deliberate irony since he is normally praised as wisest. The bodhisattva Avalokiteśvara instructs him, signalling that Mahāyāna prajñā transcends even the highest Hīnayāna attainment.",
+            "meaning_zh": "舍利子（弟子）"
+          }
+        ],
+        "translation_zh": "舍利子"
       },
       {
         "id": "s2-w3",
-        "devanagari": "पञ्चस्कन्धान्",
-        "iast": "pañcaskandhān",
-        "translation": "五蘊",
+        "devanagari": "रूपं",
+        "iast": "rūpaṃ",
+        "translation": "form, material phenomena",
+        "is_high_freq": true,
         "components": [
-          { "type": "component", "value": "pañca", "meaning": "五（數詞）" },
-          { "type": "root", "value": "√skand", "meaning": "聚積；跳躍→組合" },
-          { "type": "suffix", "value": "-ān", "meaning": "陽性複數業格語尾" }
-        ]
+          {
+            "type": "root",
+            "value": "√rūp",
+            "meaning": "to form, to shape, to display visible appearance; implies anything that can be perceived by sight and touch",
+            "meaning_zh": "成形、顯現形色"
+          },
+          {
+            "type": "suffix",
+            "value": "-a",
+            "meaning": "neuter action-noun suffix forming rūpa 'shape, form, appearance'",
+            "meaning_zh": "中性名詞後綴"
+          },
+          {
+            "type": "suffix",
+            "value": "-m (anusvāra)",
+            "meaning": "neuter nominative singular; here the subject of the copular equation — 'form [is] emptiness'",
+            "note": "rūpa is the first of the five skandhas. It denotes all material phenomena — the body, physical objects, anything that has form and is subject to change and decay. The Heart Sutra opens its central teaching by taking rūpa as its example precisely because it is the most obviously 'real' to ordinary consciousness.",
+            "meaning_zh": "中性主格單數"
+          }
+        ],
+        "translation_zh": "色"
       },
       {
         "id": "s2-w4",
-        "devanagari": "स",
-        "iast": "sa",
-        "translation": "彼（他）",
+        "devanagari": "शून्यता",
+        "iast": "śūnyatā",
+        "translation": "emptiness, voidness",
+        "is_high_freq": true,
         "components": [
-          { "type": "pronoun", "value": "sa", "meaning": "他；彼（第三人稱陽性主格）" }
-        ]
+          {
+            "type": "root",
+            "value": "√śvi",
+            "meaning": "to swell, to be puffed hollow; the root conveys something internally empty despite an outer appearance",
+            "meaning_zh": "膨脹中空"
+          },
+          {
+            "type": "suffix",
+            "value": "-nya",
+            "meaning": "adjectival suffix producing śūnya: empty, zero, void",
+            "meaning_zh": "形容後綴：空的"
+          },
+          {
+            "type": "suffix",
+            "value": "-tā",
+            "meaning": "abstract feminine noun suffix '-ness, the state of being'; śūnyatā = the state of being empty",
+            "note": "śūnyatā is not nihilistic nothingness but the absence of svabhāva (inherent self-existence) in all phenomena. Everything arises dependently (pratītyasamutpāda) and therefore nothing possesses a fixed, independent, intrinsic nature. The Chinese 空性 and Tibetan stong-pa-nyid both render the -tā suffix as 'the quality/nature of being empty'.",
+            "meaning_zh": "抽象名詞後綴：空性"
+          }
+        ],
+        "translation_zh": "空性"
       },
       {
         "id": "s2-w5",
-        "devanagari": "स्वभावशून्यान्",
-        "iast": "svabhāvaśūnyān",
-        "translation": "自性皆空",
+        "devanagari": "शून्यतैव",
+        "iast": "śūnyataiva",
+        "translation": "emptiness itself, precisely emptiness",
+        "sandhi_note": "śūnyatā + eva → śūnyataiva: vowel sandhi — final long -ā + initial e- coalesce to -ai- (this is the standard Sanskrit rule: ā + e → ai)",
         "components": [
-          { "type": "component", "value": "sva", "meaning": "自身的；本有的" },
-          { "type": "root", "value": "√bhū", "meaning": "存在；成為" },
-          { "type": "component", "value": "śūnya", "meaning": "空；零；虛空" },
-          { "type": "suffix", "value": "-ān", "meaning": "陽性複數業格語尾" }
-        ]
+          {
+            "type": "component",
+            "value": "śūnyatā",
+            "meaning": "emptiness; the base noun providing the subject",
+            "meaning_zh": "空性（基本名詞）"
+          },
+          {
+            "type": "particle",
+            "value": "eva",
+            "meaning": "emphatic-restrictive particle: exactly, just, alone, precisely; eva asserts complete identity — not 'emptiness is like form' but 'emptiness IS precisely form, nothing less and nothing other'. It is the strongest identity marker in Sanskrit.",
+            "note": "The presence of eva twice in this passage (śūnyataiva rūpaṃ; evam eva) creates a doubly emphatic frame. The sutra is insisting that this is not metaphor or analogy but literal identity, to be grasped only through direct meditative insight, not intellectual reasoning.",
+            "meaning_zh": "即是、正是（強調限定）"
+          }
+        ],
+        "translation_zh": "即是空性"
+      },
+      {
+        "id": "s2-w6",
+        "devanagari": "रूपं",
+        "iast": "rūpaṃ",
+        "translation": "form",
+        "components": [
+          {
+            "type": "noun",
+            "value": "rūpa",
+            "meaning": "form; predicate: 'emptiness itself is form' — second limb of the identity, completing the first equation",
+            "meaning_zh": "色（謂語）"
+          },
+          {
+            "type": "suffix",
+            "value": "-m",
+            "meaning": "neuter nominative singular",
+            "meaning_zh": "中性主格"
+          }
+        ],
+        "translation_zh": "色"
+      },
+      {
+        "id": "s2-w7",
+        "devanagari": "रूपान्",
+        "iast": "rūpān",
+        "translation": "from form, separated from form",
+        "sandhi_note": "rūpāt → rūpān: ablative singular; some BHS manuscripts use -ān for the ablative; source text 'rupan' corresponds to rūpān",
+        "components": [
+          {
+            "type": "noun",
+            "value": "rūpa",
+            "meaning": "form, material appearance",
+            "meaning_zh": "色"
+          },
+          {
+            "type": "suffix",
+            "value": "-āt / -ān",
+            "meaning": "ablative singular: 'from form'; establishes the logical direction of the negation — śūnyatā is not pṛthak (separate) from form",
+            "meaning_zh": "離格：從色"
+          }
+        ],
+        "translation_zh": "從色"
+      },
+      {
+        "id": "s2-w8",
+        "devanagari": "न",
+        "iast": "na",
+        "translation": "not",
+        "components": [
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "primary negation particle: not, no; from PIE *ne, cognate with Latin non, Greek ou, English no",
+            "meaning_zh": "非、不"
+          }
+        ],
+        "translation_zh": "非"
+      },
+      {
+        "id": "s2-w9",
+        "devanagari": "पृथक्",
+        "iast": "pṛthak",
+        "translation": "separate, apart, distinct",
+        "components": [
+          {
+            "type": "root",
+            "value": "√prath",
+            "meaning": "to spread out, to be extended; conveys spatial and conceptual separation",
+            "meaning_zh": "延展、分離"
+          },
+          {
+            "type": "suffix",
+            "value": "-ak",
+            "meaning": "indeclinable (avyaya) adverbial suffix; pṛthak 'separately, distinctly, in isolation' — functions as an unchangeable predicative adjective",
+            "meaning_zh": "不變化副詞後綴：別異"
+          },
+          {
+            "type": "note",
+            "value": "final -k → -g (sandhi)",
+            "meaning": "before voiced consonants, final -k assimilates to voiced -g (pṛthag rūpaṃ in the next clause)",
+            "meaning_zh": "連聲：-k→-g"
+          }
+        ],
+        "translation_zh": "別異"
+      },
+      {
+        "id": "s2-w10",
+        "devanagari": "शून्यता",
+        "iast": "śūnyatā",
+        "translation": "emptiness",
+        "components": [
+          {
+            "type": "noun",
+            "value": "śūnyatā",
+            "meaning": "emptiness; nominative singular — subject of the predication: 'emptiness is not separate from form'",
+            "meaning_zh": "空性（主語）"
+          }
+        ],
+        "translation_zh": "空性"
+      },
+      {
+        "id": "s2-w11",
+        "devanagari": "शून्ताया",
+        "iast": "śūnyatāyā",
+        "translation": "from emptiness, of emptiness",
+        "sandhi_note": "śūnyatāyāḥ → śūnyatāyā: visarga sandhi — final -āḥ before voiced nasal n- loses the visarga, yielding -ā",
+        "components": [
+          {
+            "type": "noun",
+            "value": "śūnyatā",
+            "meaning": "emptiness",
+            "meaning_zh": "空性"
+          },
+          {
+            "type": "suffix",
+            "value": "-yāḥ → -yā (sandhi)",
+            "meaning": "feminine ablative-genitive singular: 'from emptiness / of emptiness'; the symmetric predication — form is not separate from emptiness AND emptiness is not separate from form — establishes full non-duality",
+            "meaning_zh": "陰性離格/屬格：從空性"
+          }
+        ],
+        "translation_zh": "從空性"
+      },
+      {
+        "id": "s2-w12",
+        "devanagari": "न",
+        "iast": "na",
+        "translation": "not",
+        "components": [
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "negation particle (second instance in the symmetric equation)",
+            "meaning_zh": "非（第二次）"
+          }
+        ],
+        "translation_zh": "非"
+      },
+      {
+        "id": "s2-w13",
+        "devanagari": "पृथग्",
+        "iast": "pṛthag",
+        "translation": "separate",
+        "sandhi_note": "pṛthak → pṛthag: final consonant sandhi — velar -k before voiced r- (rūpaṃ) assimilates to voiced -g",
+        "components": [
+          {
+            "type": "indeclinable",
+            "value": "pṛthak → pṛthag",
+            "meaning": "same meaning as pṛthak 'separate, apart'; -g is the sandhi variant before voiced initial consonants (voiced stops and sonorants)",
+            "meaning_zh": "別異（連聲變形）"
+          }
+        ],
+        "translation_zh": "別異（連聲）"
+      },
+      {
+        "id": "s2-w14",
+        "devanagari": "रूपं",
+        "iast": "rūpaṃ",
+        "translation": "form",
+        "components": [
+          {
+            "type": "noun",
+            "value": "rūpa",
+            "meaning": "form; third predicate instance: 'emptiness is not separate from form'",
+            "meaning_zh": "色（第三次）"
+          }
+        ],
+        "translation_zh": "色"
+      },
+      {
+        "id": "s2-w15",
+        "devanagari": "यद्",
+        "iast": "yad",
+        "translation": "what, which (relative pronoun)",
+        "components": [
+          {
+            "type": "pronoun",
+            "value": "yad",
+            "meaning": "neuter nominative singular of the relative pronoun ya-stem: 'that which, whatever'; introduces the positive correlative identity: yad rūpaṃ — that which is form",
+            "meaning_zh": "凡是、所（關係代詞）"
+          },
+          {
+            "type": "suffix",
+            "value": "-d (sandhi)",
+            "meaning": "neuter nom-acc singular; final -t → -d before voiced r- by external sandhi",
+            "meaning_zh": "中性主格連聲形"
+          }
+        ],
+        "translation_zh": "凡是（關係代詞）"
+      },
+      {
+        "id": "s2-w16",
+        "devanagari": "रूपं",
+        "iast": "rūpaṃ",
+        "translation": "form",
+        "components": [
+          {
+            "type": "noun",
+            "value": "rūpa",
+            "meaning": "form; subject of the relative clause: 'that which is form — that is emptiness'",
+            "meaning_zh": "色（關係句主語）"
+          }
+        ],
+        "translation_zh": "色"
+      },
+      {
+        "id": "s2-w17",
+        "devanagari": "सा",
+        "iast": "sā",
+        "translation": "that (demonstrative, feminine)",
+        "components": [
+          {
+            "type": "pronoun",
+            "value": "sā",
+            "meaning": "feminine demonstrative pronoun nominative singular: 'that'; correlative to yad — completing 'whatever is form, that very thing is emptiness'. Feminine to agree with śūnyatā.",
+            "meaning_zh": "彼（陰性指示代詞主格）"
+          }
+        ],
+        "translation_zh": "彼（陰性指示詞）"
+      },
+      {
+        "id": "s2-w18",
+        "devanagari": "शून्यता",
+        "iast": "śūnyatā",
+        "translation": "emptiness",
+        "components": [
+          {
+            "type": "noun",
+            "value": "śūnyatā",
+            "meaning": "emptiness; predicate of sā — 'that is emptiness'; the chiasmus: form = emptiness",
+            "meaning_zh": "空性（謂語）"
+          }
+        ],
+        "translation_zh": "空性"
+      },
+      {
+        "id": "s2-w19",
+        "devanagari": "या",
+        "iast": "yā",
+        "translation": "which, that which (feminine relative)",
+        "components": [
+          {
+            "type": "pronoun",
+            "value": "yā",
+            "meaning": "feminine relative pronoun nominative singular: 'which'; introduces the reverse limb — 'that which is emptiness — that is form'. Feminine to agree with śūnyatā.",
+            "meaning_zh": "凡是（陰性關係代詞）"
+          }
+        ],
+        "translation_zh": "凡是（陰性關係詞）"
+      },
+      {
+        "id": "s2-w20",
+        "devanagari": "शून्यता",
+        "iast": "śūnyatā",
+        "translation": "emptiness",
+        "components": [
+          {
+            "type": "noun",
+            "value": "śūnyatā",
+            "meaning": "emptiness; subject of the reverse relative clause — 'which is emptiness — that is form'",
+            "meaning_zh": "空性（關係句主語）"
+          }
+        ],
+        "translation_zh": "空性"
+      },
+      {
+        "id": "s2-w21",
+        "devanagari": "तद्",
+        "iast": "tad",
+        "translation": "that (demonstrative, neuter)",
+        "components": [
+          {
+            "type": "pronoun",
+            "value": "tad",
+            "meaning": "neuter demonstrative pronoun nominative singular: 'that'; correlative to yā — 'whatever is emptiness, that is form'. Neuter to agree with rūpa.",
+            "meaning_zh": "彼（中性指示代詞）"
+          }
+        ],
+        "translation_zh": "彼（中性指示詞）"
+      },
+      {
+        "id": "s2-w22",
+        "devanagari": "रूपं",
+        "iast": "rūpaṃ",
+        "translation": "form",
+        "components": [
+          {
+            "type": "noun",
+            "value": "rūpa",
+            "meaning": "form; predicate of tad — 'that is form'; final word of the fourfold chiasmus (form=emptiness, emptiness=form)",
+            "meaning_zh": "色（謂語，倒裝呼應）"
+          }
+        ],
+        "translation_zh": "色"
+      },
+      {
+        "id": "s2-w23",
+        "devanagari": "एवं",
+        "iast": "evam",
+        "translation": "thus, in this same way",
+        "components": [
+          {
+            "type": "indeclinable",
+            "value": "evam",
+            "meaning": "adverb of manner: in this way, thus, likewise; signals that the same fourfold identity applies to all remaining aggregates without exception",
+            "meaning_zh": "如是、以此方式"
+          }
+        ],
+        "translation_zh": "如是"
+      },
+      {
+        "id": "s2-w24",
+        "devanagari": "एव",
+        "iast": "eva",
+        "translation": "exactly, just so",
+        "components": [
+          {
+            "type": "particle",
+            "value": "eva",
+            "meaning": "emphatic particle: exactly, precisely, just so; evam eva together = 'in exactly this same way'; the double emphasis ensures the listener understands the equation applies fully and uniformly to all five skandhas",
+            "meaning_zh": "即、正是（強調）"
+          }
+        ],
+        "translation_zh": "即、正是"
+      },
+      {
+        "id": "s2-w25",
+        "devanagari": "वेदना-संज्ञा-संस्कार-विज्ञानम्",
+        "iast": "vedanā-saṃjñā-saṃskāra-vijñānam",
+        "translation": "sensation, perception, mental formations, consciousness [are also thus]",
+        "is_high_freq": true,
+        "components": [
+          {
+            "type": "root",
+            "value": "√vid",
+            "meaning": "to feel, to experience, to know through the body; root of vedanā",
+            "meaning_zh": "感受、經驗"
+          },
+          {
+            "type": "component",
+            "value": "vedanā",
+            "meaning": "sensation, feeling-tone; the second skandha: the hedonic valence (pleasant, unpleasant, or neutral) that accompanies every moment of experience",
+            "meaning_zh": "受蘊"
+          },
+          {
+            "type": "prefix",
+            "value": "sam-",
+            "meaning": "together, completely, well; prefix shared by saṃjñā and saṃskāra",
+            "meaning_zh": "共同、完全"
+          },
+          {
+            "type": "root",
+            "value": "√jñā",
+            "meaning": "to know, to recognize; root of saṃjñā — sam + √jñā = co-knowing, unified recognition",
+            "meaning_zh": "知、辨識"
+          },
+          {
+            "type": "component",
+            "value": "saṃjñā",
+            "meaning": "perception, recognition, conceptualization; the third skandha: the mental factor that identifies, labels, and categorizes experience",
+            "meaning_zh": "想蘊"
+          },
+          {
+            "type": "root",
+            "value": "√kṛ",
+            "meaning": "to do, to make, to form; root of saṃskāra — sam + √kṛ = 'that which is put together', a mental/volitional formation",
+            "note": "saṃskāra carries multiple meanings across Sanskrit texts: (1) here, the fourth skandha — all volitional mental factors that shape karma; (2) in everyday Sanskrit, cultural rites of passage; (3) in Yoga philosophy, latent karmic impressions stamped on the mind-stream. All three senses relate to the idea of formative shaping.",
+            "meaning_zh": "作、造"
+          },
+          {
+            "type": "component",
+            "value": "saṃskāra",
+            "meaning": "mental formations, volitional factors; the fourth skandha: the 50+ mental factors (cetasika) that drive intention, habit, and character",
+            "meaning_zh": "行蘊"
+          },
+          {
+            "type": "prefix",
+            "value": "vi-",
+            "meaning": "distinguishing, discriminating, apart; prefix of vijñāna — vi + √jñā = discriminating, differentiating awareness",
+            "meaning_zh": "分別、辨別"
+          },
+          {
+            "type": "root",
+            "value": "√jñā",
+            "meaning": "to know; with vi- forms vijñāna: consciousness that discriminates and differentiates objects",
+            "meaning_zh": "知"
+          },
+          {
+            "type": "component",
+            "value": "vijñāna",
+            "meaning": "consciousness, discriminating awareness; the fifth skandha: the six sense-consciousnesses (eye, ear, nose, tongue, body, mind-consciousness) that arise through contact with sense objects",
+            "meaning_zh": "識蘊"
+          },
+          {
+            "type": "suffix",
+            "value": "-am",
+            "meaning": "neuter nominative-accusative singular on the final compound member; the dvandva compound (list compound) stands as collective subject: all four remaining aggregates, exactly like rūpa, are empty of inherent nature",
+            "meaning_zh": "中性主格（複合詞末尾）"
+          }
+        ],
+        "translation_zh": "受、想、行、識"
       }
     ]
   },
   {
     "id": "sentence-3",
-    "source": "色不異空，空不異色；色即是空，空即是色",
+    "source": "Iha Sariputra sarva-dharmah sunyata-laksana, anutpanna aniruddha, amala aviamala, anuna aparipurnah.",
     "words": [
       {
         "id": "s3-w1",
-        "devanagari": "रूपं",
-        "iast": "rūpaṃ",
-        "translation": "色",
-        "is_high_freq": true,
+        "devanagari": "इह",
+        "iast": "iha",
+        "translation": "here, in this [teaching]",
         "components": [
-          { "type": "root", "value": "√rūp", "meaning": "形成；顯現形相", "note": "rūpa 是佛教五蘊之首，指一切有形物質現象。在《心經》中它作為空性論述的核心對象，象徵『可感知的現象界』。" },
-          { "type": "suffix", "value": "-a", "meaning": "中性名詞語尾" }
-        ]
+          {
+            "type": "indeclinable",
+            "value": "iha",
+            "meaning": "here, in this context; marks direct doctrinal address (second use)",
+            "meaning_zh": "此處"
+          }
+        ],
+        "translation_zh": "此處"
       },
       {
         "id": "s3-w2",
-        "devanagari": "शून्यता",
-        "iast": "śūnyatā",
-        "translation": "空性",
-        "is_high_freq": true,
+        "devanagari": "शारिपुत्र",
+        "iast": "śāriputra",
+        "translation": "Śāriputra",
         "components": [
-          { "type": "root", "value": "√śvi", "meaning": "膨脹；中空→空", "note": "śūnyatā 是《心經》的哲學核心。字根描述物體內部中空的狀態，在大乘哲學中引申為一切法『無自性存在』的究竟實相。」" },
-          { "type": "suffix", "value": "-yatā", "meaning": "抽象名詞語尾，表示『…之性質』" }
-        ]
+          {
+            "type": "noun",
+            "value": "śāriputra",
+            "meaning": "the disciple addressed; vocative or nominative of address (second use in the sutra)",
+            "meaning_zh": "舍利子（第二次）"
+          }
+        ],
+        "translation_zh": "舍利子"
       },
       {
         "id": "s3-w3",
-        "devanagari": "न पृथक्",
-        "iast": "na pṛthak",
-        "translation": "不異",
+        "devanagari": "सर्वधर्माः",
+        "iast": "sarva-dharmāḥ",
+        "translation": "all dharmas, all phenomena",
         "components": [
-          { "type": "negation", "value": "na", "meaning": "不；非（否定詞）" },
-          { "type": "indeclinable", "value": "pṛthak", "meaning": "分離地；相異地" }
-        ]
+          {
+            "type": "component",
+            "value": "sarva",
+            "meaning": "all, every, whole; from PIE *sol-, cognate with Latin salvus; as a quantifier it admits no exception",
+            "meaning_zh": "一切、全部"
+          },
+          {
+            "type": "root",
+            "value": "√dhṛ",
+            "meaning": "to hold, to support, to sustain; root of dharma",
+            "meaning_zh": "持、支持"
+          },
+          {
+            "type": "component",
+            "value": "dharma",
+            "meaning": "phenomenon, thing, basic constituent of existence; in Abhidharma: the irreducible elements of experience (e.g., rūpa-dharmas, citta-dharmas); also: law, norm, teaching, duty — context determines which sense applies",
+            "note": "In this context dharma means 'all phenomena, all things that exist' — not the Buddhist teaching (Dharma with capital D) but every conceivable entity. The claim is that without exception every single existent is marked by śūnyatā.",
+            "meaning_zh": "法、現象"
+          },
+          {
+            "type": "suffix",
+            "value": "-āḥ",
+            "meaning": "masculine nominative plural: 'all dharmas [are]'; subject of all the following adjective predicates",
+            "meaning_zh": "陽性主格複數"
+          }
+        ],
+        "translation_zh": "一切法"
       },
       {
         "id": "s3-w4",
-        "devanagari": "रूपान्न",
-        "iast": "rūpān na",
-        "translation": "色（亦）非",
+        "devanagari": "शून्यतालक्षणाः",
+        "iast": "śūnyatā-lakṣaṇāḥ",
+        "translation": "characterized by emptiness, marked by voidness",
         "components": [
-          { "type": "noun", "value": "rūpa", "meaning": "色；物質形相" },
-          { "type": "suffix", "value": "-āt", "meaning": "從格（離格）語尾，表示來源或分離" },
-          { "type": "negation", "value": "na", "meaning": "非；不" }
-        ]
+          {
+            "type": "component",
+            "value": "śūnyatā",
+            "meaning": "emptiness; first member of the bahuvrīhi compound",
+            "meaning_zh": "空性"
+          },
+          {
+            "type": "root",
+            "value": "√lakṣ",
+            "meaning": "to mark, to perceive, to distinguish; root of lakṣaṇa 'mark, characteristic, defining feature'",
+            "meaning_zh": "標記、辨別"
+          },
+          {
+            "type": "component",
+            "value": "lakṣaṇa",
+            "meaning": "mark, characteristic, defining feature; in Buddhist logic, the lakṣaṇa is the essential property that defines a category",
+            "meaning_zh": "相、特徵"
+          },
+          {
+            "type": "suffix",
+            "value": "-āḥ (bahuvrīhi)",
+            "meaning": "masculine nominative plural adjective; the compound śūnyatā-lakṣaṇāḥ is a bahuvrīhi ('having emptiness as their mark') — all dharmas are defined and characterized by the property of being śūnya",
+            "meaning_zh": "持業釋複合詞陽性主格複數"
+          }
+        ],
+        "translation_zh": "空性相"
       },
       {
         "id": "s3-w5",
-        "devanagari": "शून्यतायाः",
-        "iast": "śūnyatāyāḥ",
-        "translation": "空性（之）",
+        "devanagari": "अनुत्पन्नाः",
+        "iast": "anutpannāḥ",
+        "translation": "unborn, not arisen, not produced",
         "components": [
-          { "type": "component", "value": "śūnyatā", "meaning": "空性」" },
-          { "type": "suffix", "value": "-yāḥ", "meaning": "陰性單數屬格語尾，表示『…的』" }
-        ]
+          {
+            "type": "prefix",
+            "value": "an-",
+            "meaning": "negative prefix before vowels: not, un-; the privative prefix that negates the following term",
+            "meaning_zh": "否定前綴（元音前）"
+          },
+          {
+            "type": "prefix",
+            "value": "ut-",
+            "meaning": "up, out, forth; directional prefix of arising and emergence",
+            "meaning_zh": "出、向上"
+          },
+          {
+            "type": "root",
+            "value": "√pad",
+            "meaning": "to fall, to step, to arise; in combination utpanna = 'arisen, produced, come forth'",
+            "meaning_zh": "生起、產生"
+          },
+          {
+            "type": "suffix",
+            "value": "-na",
+            "meaning": "past passive participle suffix: utpanna = 'arisen, produced'",
+            "meaning_zh": "過去被動分詞"
+          },
+          {
+            "type": "suffix",
+            "value": "-āḥ",
+            "meaning": "masculine nominative plural: 'not arisen'; all dharmas in their empty nature were never produced from a self-existing cause",
+            "note": "anutpanna is the first of four paired negations expressing the non-dual nature of emptiness: not-born/not-ceased, not-stained/not-pure, not-decreased/not-increased. These negate the most fundamental conceptual pairs through which ordinary mind structures reality.",
+            "meaning_zh": "陽性主格複數：不生"
+          }
+        ],
+        "translation_zh": "不生"
       },
       {
         "id": "s3-w6",
-        "devanagari": "यद्रूपं",
-        "iast": "yad rūpaṃ",
-        "translation": "色即是",
+        "devanagari": "अनिरुद्धाः",
+        "iast": "aniruddhāḥ",
+        "translation": "not ceased, not destroyed, not extinguished",
         "components": [
-          { "type": "pronoun", "value": "yad", "meaning": "凡是…；此（關係代詞）" },
-          { "type": "noun", "value": "rūpa", "meaning": "色；物質形相" }
-        ]
+          {
+            "type": "prefix",
+            "value": "an-",
+            "meaning": "not, un- (privative before vowels)",
+            "meaning_zh": "不、非"
+          },
+          {
+            "type": "prefix",
+            "value": "ni-",
+            "meaning": "down, into, completely; prefix indicating suppression or cessation",
+            "meaning_zh": "下、完全"
+          },
+          {
+            "type": "root",
+            "value": "√rudh",
+            "meaning": "to obstruct, to stop, to suppress; in niruddha: 'stopped, ceased, extinguished'",
+            "meaning_zh": "阻止、滅"
+          },
+          {
+            "type": "suffix",
+            "value": "-dha (past participle) + -āḥ",
+            "meaning": "masculine nominative plural: 'not ceased'; paired with anutpanna to state that emptiness is beyond both arising and cessation — the two poles of conditioned existence",
+            "meaning_zh": "陽性主格複數：不滅"
+          }
+        ],
+        "translation_zh": "不滅"
       },
       {
         "id": "s3-w7",
-        "devanagari": "सा शून्यता",
-        "iast": "sā śūnyatā",
-        "translation": "即是空",
+        "devanagari": "अमलाः",
+        "iast": "amalāḥ",
+        "translation": "unstained, immaculate, without defilement",
         "components": [
-          { "type": "pronoun", "value": "sā", "meaning": "彼（陰性指示代詞）」" },
-          { "type": "component", "value": "śūnyatā", "meaning": "空性" }
-        ]
+          {
+            "type": "prefix",
+            "value": "a-",
+            "meaning": "negative prefix before consonants: not, un-",
+            "meaning_zh": "不（輔音前）"
+          },
+          {
+            "type": "root",
+            "value": "√mal",
+            "meaning": "dirt, impurity, stain; mala = defilement, moral/physical stain; cognate with Latin malus 'bad'",
+            "meaning_zh": "污垢、染污"
+          },
+          {
+            "type": "suffix",
+            "value": "-āḥ",
+            "meaning": "masculine nominative plural adjective: 'without stain'; in the context of emptiness, phenomena are neither intrinsically stained nor intrinsically pure",
+            "meaning_zh": "陽性主格複數：不垢"
+          }
+        ],
+        "translation_zh": "不垢"
+      },
+      {
+        "id": "s3-w8",
+        "devanagari": "अविमलाः",
+        "iast": "avimalāḥ",
+        "translation": "not unstained, not pure (i.e. beyond the pure/impure distinction)",
+        "components": [
+          {
+            "type": "prefix",
+            "value": "a-",
+            "meaning": "negative prefix: not",
+            "meaning_zh": "不"
+          },
+          {
+            "type": "prefix",
+            "value": "vi-",
+            "meaning": "apart, away from; prefix adding the sense of separation from impurity",
+            "meaning_zh": "遠離"
+          },
+          {
+            "type": "component",
+            "value": "vimala",
+            "meaning": "free from stain, pure, spotless; vi + mala = 'away from stain'; vimala is already a positive quality (purity)",
+            "meaning_zh": "淨、無垢"
+          },
+          {
+            "type": "suffix",
+            "value": "-āḥ",
+            "meaning": "masculine nominative plural: avimalāḥ = 'not [even] pure'; Conze translates 'not immaculate'; Nāgārjuna's dialectic: emptiness is beyond both the impure (amala) and the pure (vimala) — it negates all qualifying predicates",
+            "note": "This pairing amalāḥ avimalāḥ is one of the most philosophically dense phrases in the Heart Sutra. The sutra does not say emptiness is pure — it says it is neither impure nor pure. This transcends the soteriological frame in which practice purifies the mind, pointing instead to a ground that is already beyond both conditions.",
+            "meaning_zh": "陽性主格複數：不淨"
+          }
+        ],
+        "translation_zh": "不淨"
+      },
+      {
+        "id": "s3-w9",
+        "devanagari": "अनूनाः",
+        "iast": "anūnāḥ",
+        "translation": "not deficient, not lacking, complete",
+        "components": [
+          {
+            "type": "prefix",
+            "value": "an-",
+            "meaning": "not (before vowel)",
+            "meaning_zh": "不（元音前）"
+          },
+          {
+            "type": "root",
+            "value": "√ūn",
+            "meaning": "to be lacking, to be deficient; ūna = less, deficient, incomplete",
+            "meaning_zh": "缺少、不足"
+          },
+          {
+            "type": "suffix",
+            "value": "-āḥ",
+            "meaning": "masculine nominative plural: 'not deficient'; emptiness is not lacking anything — it is not a depleted or diminished state",
+            "meaning_zh": "陽性主格複數：不減"
+          }
+        ],
+        "translation_zh": "不減"
+      },
+      {
+        "id": "s3-w10",
+        "devanagari": "अपरिपूर्णाः",
+        "iast": "aparipūrṇāḥ",
+        "translation": "not filled, not increased, not replete",
+        "components": [
+          {
+            "type": "prefix",
+            "value": "a-",
+            "meaning": "not (privative)",
+            "meaning_zh": "不"
+          },
+          {
+            "type": "prefix",
+            "value": "pari-",
+            "meaning": "around, fully, completely; intensive prefix",
+            "meaning_zh": "圓滿、完全"
+          },
+          {
+            "type": "root",
+            "value": "√pṛ / √pūr",
+            "meaning": "to fill, to be full; root of pūrṇa 'full, complete, replete'",
+            "meaning_zh": "充滿"
+          },
+          {
+            "type": "suffix",
+            "value": "-ṇa (past participle) + -āḥ",
+            "meaning": "masculine nominative plural: 'not filled, not augmented'; paired with anūnā: emptiness is neither increased nor decreased — it has no quantity that can grow or shrink",
+            "note": "The final pair anūnāḥ aparipūrṇāḥ ('not deficient, not full') negates the economic metaphors of spiritual progress: emptiness is not something that can be accumulated, depleted, or completed. This directly challenges meditative frameworks built around notions of purification and accumulation of merit.",
+            "meaning_zh": "陽性主格複數：不增"
+          }
+        ],
+        "translation_zh": "不增"
       }
     ]
   },
   {
     "id": "sentence-4",
-    "source": "是故空中無色，無受想行識；無眼耳鼻舌身意",
+    "source": "Tasmac Chariputra sunyatayam na rupam na vedana na samjna na samskarah na vijnanam. Na caksuh-srotra-ghranajihva-kaya-manamsi. Na rupa-sabda-gandha-rasa-sprastavaya-dharmah. Na caksur-dhatur yavan na manovjnana-dhatuh. Na-avidya na-avidya-ksayo yavan na jara-maranam na jara-marana-ksayo. Na duhkha-samudaya-nirodha-marga. Na jnanam, na praptir na-apraptih.",
     "words": [
       {
         "id": "s4-w1",
-        "devanagari": "तस्माच्छारिपुत्र",
-        "iast": "tasmāc chāriputra",
-        "translation": "是故，舍利子",
+        "devanagari": "तस्माच्",
+        "iast": "tasmāc",
+        "translation": "therefore, for this reason",
+        "sandhi_note": "tasmāt → tasmāc: external sandhi — final dental -t before palatal ch- (Chāriputra) assimilates to palatal -c",
         "components": [
-          { "type": "pronoun", "value": "tasmāt", "meaning": "因此；故（從格指示代詞）" },
-          { "type": "component", "value": "śāri", "meaning": "印度八哥鳥（舍利）" },
-          { "type": "component", "value": "putra", "meaning": "子；後代" }
-        ]
+          {
+            "type": "pronoun",
+            "value": "tad (ablative)",
+            "meaning": "neuter demonstrative, ablative singular: tasmāt = 'from that, because of that, therefore'; a stock inferential connector in Sanskrit philosophical prose",
+            "meaning_zh": "故此、因此"
+          },
+          {
+            "type": "suffix",
+            "value": "-smāt → -smāc (sandhi)",
+            "meaning": "ablative case suffix; the final -t assimilates to -c before the palatal initial of Chāriputra",
+            "meaning_zh": "離格連聲"
+          }
+        ],
+        "translation_zh": "是故"
       },
       {
         "id": "s4-w2",
-        "devanagari": "शून्यतायां",
-        "iast": "śūnyatāyāṃ",
-        "translation": "空性中",
+        "devanagari": "छारिपुत्र",
+        "iast": "chāriputra",
+        "translation": "Śāriputra (sandhi form)",
+        "sandhi_note": "śāriputra → chāriputra: initial ś- after tasmāc becomes aspirated ch- by external sandhi (sibilant + stop cluster); the c + ś → c + ch is the standard rule",
         "components": [
-          { "type": "component", "value": "śūnyatā", "meaning": "空性" },
-          { "type": "suffix", "value": "-yāṃ", "meaning": "陰性單數處格語尾，表示『在…之中』" }
-        ]
+          {
+            "type": "noun",
+            "value": "śāriputra → chāriputra",
+            "meaning": "Śāriputra; the name's initial ś- is aspirated to ch- after the preceding -c of tasmāc by the palatal consonant sandhi rule. Both tasmāc chāriputra form a standard incipit formula at doctrinal boundaries in the sutra.",
+            "meaning_zh": "舍利子（連聲變形）"
+          }
+        ],
+        "translation_zh": "舍利子"
       },
       {
         "id": "s4-w3",
-        "devanagari": "न रूपं",
-        "iast": "na rūpaṃ",
-        "translation": "無色",
-        "is_high_freq": true,
+        "devanagari": "शून्यतायां",
+        "iast": "śūnyatāyāṃ",
+        "translation": "in emptiness, within the sphere of emptiness",
         "components": [
-          { "type": "negation", "value": "na", "meaning": "無；非（否定詞）", "note": "na 是《心經》結構性核心，連用十餘次否定五蘊、六根、四諦，其哲學意涵非邏輯否定，而是指向「無自性」——法不可得，故曰「無」。" },
-          { "type": "noun", "value": "rūpa", "meaning": "色；物質形相" }
-        ]
+          {
+            "type": "noun",
+            "value": "śūnyatā",
+            "meaning": "emptiness",
+            "meaning_zh": "空性"
+          },
+          {
+            "type": "suffix",
+            "value": "-yāṃ",
+            "meaning": "feminine locative singular: 'in, within, in the context of'; śūnyatāyāṃ = 'in [the domain of] emptiness'; all the following negations apply within the perspective of emptiness, not from the perspective of conventional reality",
+            "meaning_zh": "陰性位格：空性中"
+          }
+        ],
+        "translation_zh": "空性中"
       },
       {
         "id": "s4-w4",
-        "devanagari": "न वेदना",
-        "iast": "na vedanā",
-        "translation": "無受",
+        "devanagari": "न रूपं",
+        "iast": "na rūpaṃ",
+        "translation": "no form, form does not exist [in emptiness]",
+        "is_high_freq": true,
         "components": [
-          { "type": "negation", "value": "na", "meaning": "無；非" },
-          { "type": "root", "value": "√vid", "meaning": "感受；體驗；知曉" },
-          { "type": "suffix", "value": "-anā", "meaning": "陰性名詞語尾，表感受活動" }
-        ]
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not; the particle that will be repeated 18+ times in this sentence — the sutra's systematic emptying of all conventional referents",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "noun",
+            "value": "rūpa",
+            "meaning": "form; the first skandha; within the perspective of śūnyatā, no fixed, inherently-existent form can be found",
+            "note": "The na that opens each negation in this long sentence is not the na of ordinary denial ('there is no table here'). It is the na of the prajñāpāramitā: within the perspective of emptiness, no phenomenon possesses independent, fixed, findable existence. This is a shift in ontological register, not empirical negation.",
+            "meaning_zh": "色"
+          }
+        ],
+        "translation_zh": "無色"
       },
       {
         "id": "s4-w5",
-        "devanagari": "न संज्ञा",
-        "iast": "na saṃjñā",
-        "translation": "無想",
+        "devanagari": "न वेदना",
+        "iast": "na vedanā",
+        "translation": "no sensation",
         "components": [
-          { "type": "negation", "value": "na", "meaning": "無；非" },
-          { "type": "prefix", "value": "sam-", "meaning": "完整地；共同地" },
-          { "type": "root", "value": "√jñā", "meaning": "知曉；認識」" },
-          { "type": "suffix", "value": "-ā", "meaning": "陰性名詞語尾" }
-        ]
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "root",
+            "value": "√vid",
+            "meaning": "to feel, to sense, to experience",
+            "meaning_zh": "受"
+          },
+          {
+            "type": "component",
+            "value": "vedanā",
+            "meaning": "sensation, feeling-tone; the second skandha: pleasant, unpleasant, or neutral affective coloring of experience"
+          }
+        ],
+        "translation_zh": "無受"
       },
       {
         "id": "s4-w6",
-        "devanagari": "न संस्कारा",
-        "iast": "na saṃskārā",
-        "translation": "無行",
+        "devanagari": "न संज्ञा",
+        "iast": "na saṃjñā",
+        "translation": "no perception",
         "components": [
-          { "type": "negation", "value": "na", "meaning": "無；非" },
-          { "type": "prefix", "value": "sam-", "meaning": "完整地；總和" },
-          { "type": "root", "value": "√kṛ", "meaning": "做；造作；形塑" },
-          { "type": "suffix", "value": "-āra", "meaning": "表行為結果的名詞語尾」" }
-        ]
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "component",
+            "value": "saṃjñā",
+            "meaning": "perception, recognition, conceptual labeling; the third skandha: the mental factor that recognizes objects by their marks and assigns them names",
+            "meaning_zh": "想"
+          }
+        ],
+        "translation_zh": "無想"
       },
       {
         "id": "s4-w7",
-        "devanagari": "न विज्ञानम्",
-        "iast": "na vijñānam",
-        "translation": "無識",
+        "devanagari": "न संस्काराः",
+        "iast": "na saṃskārāḥ",
+        "translation": "no mental formations",
         "components": [
-          { "type": "negation", "value": "na", "meaning": "無；非" },
-          { "type": "prefix", "value": "vi-", "meaning": "分別地；個別地" },
-          { "type": "root", "value": "√jñā", "meaning": "知曉；識別" },
-          { "type": "suffix", "value": "-ana", "meaning": "中性名詞語尾，表行為或其結果" }
-        ]
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "component",
+            "value": "saṃskārāḥ",
+            "meaning": "mental formations, volitional factors; the fourth skandha; masculine nominative plural; all the intentional, habitual, and karmic formations that drive behavior",
+            "meaning_zh": "行（複數）"
+          }
+        ],
+        "translation_zh": "無行"
+      },
+      {
+        "id": "s4-w8",
+        "devanagari": "न विज्ञानं",
+        "iast": "na vijñānaṃ",
+        "translation": "no consciousness",
+        "components": [
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "component",
+            "value": "vijñānaṃ",
+            "meaning": "consciousness, discriminating awareness; the fifth skandha; neuter nominative; the six sense-consciousnesses (visual, auditory, olfactory, gustatory, tactile, mental)",
+            "meaning_zh": "識"
+          }
+        ],
+        "translation_zh": "無識"
+      },
+      {
+        "id": "s4-w9",
+        "devanagari": "न चक्षुः-श्रोत्र-घ्राण-जिह्वा-काय-मनांसि",
+        "iast": "na cakṣuḥ-śrotra-ghrāṇa-jihvā-kāya-manāṃsi",
+        "translation": "no eye, ear, nose, tongue, body, or mind (six sense faculties)",
+        "components": [
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "root",
+            "value": "√cakṣ",
+            "meaning": "to see, to shine; root of cakṣus 'eye', the organ of visual consciousness",
+            "meaning_zh": "見、光明"
+          },
+          {
+            "type": "component",
+            "value": "cakṣus",
+            "meaning": "eye; the visual sense faculty (indriya)",
+            "meaning_zh": "眼"
+          },
+          {
+            "type": "root",
+            "value": "√śru",
+            "meaning": "to hear; root of śrotra 'ear', the auditory sense faculty",
+            "meaning_zh": "聽"
+          },
+          {
+            "type": "component",
+            "value": "śrotra",
+            "meaning": "ear; auditory faculty",
+            "meaning_zh": "耳"
+          },
+          {
+            "type": "root",
+            "value": "√ghrā",
+            "meaning": "to smell; root of ghrāṇa 'nose', the olfactory faculty",
+            "meaning_zh": "嗅"
+          },
+          {
+            "type": "component",
+            "value": "ghrāṇa",
+            "meaning": "nose; olfactory faculty",
+            "meaning_zh": "鼻"
+          },
+          {
+            "type": "root",
+            "value": "√jih",
+            "meaning": "to taste; root of jihvā 'tongue', the gustatory faculty",
+            "meaning_zh": "嚐"
+          },
+          {
+            "type": "component",
+            "value": "jihvā",
+            "meaning": "tongue; gustatory faculty",
+            "meaning_zh": "舌"
+          },
+          {
+            "type": "root",
+            "value": "√ci / √kay",
+            "meaning": "to accumulate, to be formed; root of kāya 'body'",
+            "meaning_zh": "積聚"
+          },
+          {
+            "type": "component",
+            "value": "kāya",
+            "meaning": "body; the tactile sense faculty",
+            "meaning_zh": "身"
+          },
+          {
+            "type": "root",
+            "value": "√man",
+            "meaning": "to think; root of manas 'mind', the sixth sense faculty in Buddhist epistemology",
+            "meaning_zh": "思"
+          },
+          {
+            "type": "component",
+            "value": "manas",
+            "meaning": "mind, mental faculty; in Buddhist analysis the sixth sense organ, which processes mental objects (dharmas) just as the eye processes visual forms",
+            "note": "The six sense faculties (ṣaḍ-indriyāṇi) represent the six modes of contact between consciousness and the world. Including manas as a sixth 'sense' is a distinctive feature of Buddhist epistemology: the mind directly perceives mental objects (thoughts, concepts, images) just as the eye perceives colors. All six are denied inherent existence within śūnyatā.",
+            "meaning_zh": "意"
+          },
+          {
+            "type": "suffix",
+            "value": "-āṃsi",
+            "meaning": "neuter nominative plural; the six sense faculties taken as a collective subject",
+            "meaning_zh": "中性主格複數（六根）"
+          }
+        ],
+        "translation_zh": "無眼、耳、鼻、舌、身、意"
+      },
+      {
+        "id": "s4-w10",
+        "devanagari": "न रूप-शब्द-गन्ध-रस-स्प्रष्टव्य-धर्माः",
+        "iast": "na rūpa-śabda-gandha-rasa-spraṣṭavya-dharmāḥ",
+        "translation": "no form, sound, smell, taste, touch, or mental objects (six sense objects)",
+        "components": [
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "component",
+            "value": "rūpa",
+            "meaning": "visible form (here as sense object, not the skandha rūpa); the object of the eye",
+            "meaning_zh": "色（境）"
+          },
+          {
+            "type": "root",
+            "value": "√śabd",
+            "meaning": "to sound; root of śabda 'sound, word', the object of the ear",
+            "meaning_zh": "聲響"
+          },
+          {
+            "type": "component",
+            "value": "śabda",
+            "meaning": "sound; the object of auditory consciousness",
+            "meaning_zh": "聲"
+          },
+          {
+            "type": "root",
+            "value": "√ghrā",
+            "meaning": "to smell; root of gandha 'smell, scent'",
+            "meaning_zh": "嗅"
+          },
+          {
+            "type": "component",
+            "value": "gandha",
+            "meaning": "smell, scent; the object of olfactory consciousness",
+            "meaning_zh": "香"
+          },
+          {
+            "type": "root",
+            "value": "√ras",
+            "meaning": "to taste, to relish; root of rasa 'taste, flavor'",
+            "meaning_zh": "嚐、品味"
+          },
+          {
+            "type": "component",
+            "value": "rasa",
+            "meaning": "taste, flavor; the object of gustatory consciousness",
+            "meaning_zh": "味"
+          },
+          {
+            "type": "root",
+            "value": "√spṛś",
+            "meaning": "to touch, to contact; root of spraṣṭavya 'that which can be touched'",
+            "meaning_zh": "觸"
+          },
+          {
+            "type": "component",
+            "value": "spraṣṭavya",
+            "meaning": "the tangible, touchable; the object of tactile consciousness; gerundive (-tavya) = 'to be touched'",
+            "meaning_zh": "觸（境）"
+          },
+          {
+            "type": "component",
+            "value": "dharmāḥ",
+            "meaning": "mental objects (dharma-āyatana); the objects of the mind-faculty (manas); includes all concepts, images, memories, and mental events",
+            "note": "These are the six sense objects (ṣaḍ-viṣayāḥ / āyatanāni), the counterparts of the six sense faculties. Together with the six faculties they form the twelve āyatanas, the twelve bases of sense experience. None possesses inherent existence.",
+            "meaning_zh": "法（境）"
+          }
+        ],
+        "translation_zh": "無色、聲、香、味、觸、法"
+      },
+      {
+        "id": "s4-w11",
+        "devanagari": "न चक्षुर्धातुः",
+        "iast": "na cakṣur-dhātuḥ",
+        "translation": "no eye-element (beginning of the eighteen dhātus)",
+        "sandhi_note": "cakṣuḥ + dhātuḥ → cakṣur-dhātuḥ: visarga sandhi — -uḥ before voiced dh- becomes -ur-",
+        "components": [
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "component",
+            "value": "cakṣus → cakṣur-",
+            "meaning": "eye (visarga sandhi form)",
+            "meaning_zh": "眼（連聲）"
+          },
+          {
+            "type": "root",
+            "value": "√dhā",
+            "meaning": "to hold, to place; root of dhātu 'element, constituent, that which holds or supports'",
+            "meaning_zh": "持、安立"
+          },
+          {
+            "type": "component",
+            "value": "dhātu",
+            "meaning": "element, realm, basic constituent; in Buddhist Abhidharma, the eighteen dhātus = 6 faculties + 6 objects + 6 consciousnesses; cakṣur-dhātu = eye-element",
+            "meaning_zh": "界"
+          }
+        ],
+        "translation_zh": "無眼界"
+      },
+      {
+        "id": "s4-w12",
+        "devanagari": "यावन्",
+        "iast": "yāvan",
+        "translation": "up to, as far as, all the way through",
+        "components": [
+          {
+            "type": "indeclinable",
+            "value": "yāvat → yāvan",
+            "meaning": "correlative adverb of extent: 'up to, as far as'; here used as a compression formula — 'from the eye-element all the way to (yāvat) the mind-consciousness-element', indicating that all eighteen dhātus are negated without listing each one",
+            "meaning_zh": "乃至"
+          }
+        ],
+        "translation_zh": "乃至"
+      },
+      {
+        "id": "s4-w13",
+        "devanagari": "न मनोविज्ञानधातुः",
+        "iast": "na manovijñāna-dhātuḥ",
+        "translation": "no mind-consciousness-element (the eighteenth dhātu)",
+        "components": [
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "component",
+            "value": "manas",
+            "meaning": "mind, mental faculty; the sixth sense organ",
+            "meaning_zh": "意"
+          },
+          {
+            "type": "component",
+            "value": "vijñāna",
+            "meaning": "consciousness; discriminating awareness",
+            "meaning_zh": "識"
+          },
+          {
+            "type": "component",
+            "value": "dhātu",
+            "meaning": "element; manovijñāna-dhātu = the mind-consciousness-element, the eighteenth and final dhātu; its negation closes the dhātu enumeration",
+            "meaning_zh": "界"
+          }
+        ],
+        "translation_zh": "無意識界"
+      },
+      {
+        "id": "s4-w14",
+        "devanagari": "नाविद्या",
+        "iast": "nāvidyā",
+        "translation": "no ignorance",
+        "sandhi_note": "na + avidyā → nāvidyā: vowel sandhi — a + a → ā (short a before short a coalesces to long ā)",
+        "components": [
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "prefix",
+            "value": "a-",
+            "meaning": "not, un-; the privative prefix making avidyā 'non-knowledge, ignorance'",
+            "meaning_zh": "否定"
+          },
+          {
+            "type": "root",
+            "value": "√vid",
+            "meaning": "to know, to see; vidyā = knowledge, science, wisdom; avidyā = ignorance, the fundamental not-knowing",
+            "meaning_zh": "知"
+          },
+          {
+            "type": "component",
+            "value": "avidyā",
+            "meaning": "ignorance; the first of the twelve nidānas (links of dependent origination); in Madhyamaka: the misconception of inherent existence that is the root cause of all suffering",
+            "note": "avidyā is the deepest link in the chain of dependent origination (pratītyasamutpāda). All twelve links are negated in this sentence. The Heart Sutra's 'no ignorance' does not deny that ignorance conventionally exists and causes suffering; it denies that ignorance is an ultimately existing, self-standing entity.",
+            "meaning_zh": "無明"
+          }
+        ],
+        "translation_zh": "無無明"
+      },
+      {
+        "id": "s4-w15",
+        "devanagari": "नाविद्याक्षयः",
+        "iast": "nāvidyā-kṣayaḥ",
+        "translation": "no exhaustion of ignorance",
+        "sandhi_note": "na + avidyā → nā- (same vowel sandhi as above)",
+        "components": [
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "component",
+            "value": "avidyā",
+            "meaning": "ignorance",
+            "meaning_zh": "無明"
+          },
+          {
+            "type": "root",
+            "value": "√kṣi",
+            "meaning": "to diminish, to exhaust, to consume; kṣaya = exhaustion, wearing away, cessation",
+            "meaning_zh": "消盡、耗盡"
+          },
+          {
+            "type": "component",
+            "value": "kṣayaḥ",
+            "meaning": "exhaustion, cessation; nāvidyā-kṣayaḥ = 'no exhaustion of ignorance'; within śūnyatā not even the cessation of ignorance is a findable, inherently existing event",
+            "meaning_zh": "盡"
+          }
+        ],
+        "translation_zh": "無無明盡"
+      },
+      {
+        "id": "s4-w16",
+        "devanagari": "यावन्",
+        "iast": "yāvan",
+        "translation": "up to, as far as",
+        "components": [
+          {
+            "type": "indeclinable",
+            "value": "yāvat",
+            "meaning": "compression formula (second use): 'from no-ignorance / no-cessation-of-ignorance, all the way through to no-aging-and-death / no-cessation-of-aging-and-death'; all twelve nidānas and their cessations are negated",
+            "meaning_zh": "乃至（第二次）"
+          }
+        ],
+        "translation_zh": "乃至"
+      },
+      {
+        "id": "s4-w17",
+        "devanagari": "न जरामरणं",
+        "iast": "na jarā-maraṇaṃ",
+        "translation": "no aging-and-death",
+        "components": [
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "root",
+            "value": "√jṝ",
+            "meaning": "to wear away, to grow old; root of jarā 'old age, aging, decay'",
+            "meaning_zh": "衰老"
+          },
+          {
+            "type": "component",
+            "value": "jarā",
+            "meaning": "aging, senescence; the eleventh nidāna",
+            "meaning_zh": "老"
+          },
+          {
+            "type": "root",
+            "value": "√mṛ",
+            "meaning": "to die; root of maraṇa 'death, dying'; cognate with Latin mors, English murder",
+            "meaning_zh": "死"
+          },
+          {
+            "type": "component",
+            "value": "maraṇaṃ",
+            "meaning": "death; the twelfth and final nidāna; jarā-maraṇa is a dvandva = aging-and-death, the culminating suffering that motivates the entire Buddhist path",
+            "meaning_zh": "死"
+          }
+        ],
+        "translation_zh": "無老死"
+      },
+      {
+        "id": "s4-w18",
+        "devanagari": "न जरामरणक्षयः",
+        "iast": "na jarā-maraṇa-kṣayaḥ",
+        "translation": "no exhaustion of aging-and-death",
+        "components": [
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "component",
+            "value": "jarā-maraṇa",
+            "meaning": "aging and death",
+            "meaning_zh": "老死"
+          },
+          {
+            "type": "component",
+            "value": "kṣayaḥ",
+            "meaning": "exhaustion, cessation; the cessation of jarā-maraṇa is the goal of the spiritual path — and even this is negated within śūnyatā, pointing to a liberation beyond the achieving/not-achieving frame",
+            "meaning_zh": "盡"
+          }
+        ],
+        "translation_zh": "無老死盡"
+      },
+      {
+        "id": "s4-w19",
+        "devanagari": "न दुःखसमुदयनिरोधमार्गाः",
+        "iast": "na duḥkha-samudaya-nirodha-mārgāḥ",
+        "translation": "no suffering, no arising, no cessation, no path (the Four Noble Truths)",
+        "is_high_freq": true,
+        "components": [
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "root",
+            "value": "√duḥ + √kha",
+            "meaning": "duḥ = bad, difficult; kha = axle-hole, space; duḥkha = 'bad axle-fit' → suffering, unsatisfactoriness; the First Noble Truth",
+            "meaning_zh": "苦（字根）"
+          },
+          {
+            "type": "component",
+            "value": "duḥkha",
+            "meaning": "suffering, unsatisfactoriness, existential dissatisfaction; the First Noble Truth; includes pain, impermanence of pleasure, and the pervasive unsatisfactoriness of conditioned existence",
+            "note": "The Four Noble Truths (catvāry āryasatyāni) — suffering, its arising, its cessation, and the path to cessation — constitute the foundational teaching of Buddhism. Their negation here does not deny their conventional truth but asserts that within ultimate reality (śūnyatā), not even 'cessation of suffering' is a findable, inherently existing phenomenon.",
+            "meaning_zh": "苦（第一聖諦）"
+          },
+          {
+            "type": "root",
+            "value": "√sam + √ud + √i",
+            "meaning": "to arise together; samudaya = arising, origin; the Second Noble Truth: the arising of suffering through craving (tṛṣṇā)",
+            "meaning_zh": "集起"
+          },
+          {
+            "type": "component",
+            "value": "samudaya",
+            "meaning": "arising, origin; the Second Noble Truth",
+            "meaning_zh": "集（第二聖諦）"
+          },
+          {
+            "type": "prefix",
+            "value": "ni-",
+            "meaning": "down, cessation",
+            "meaning_zh": "滅、息"
+          },
+          {
+            "type": "root",
+            "value": "√rudh",
+            "meaning": "to block, to stop; nirodha = cessation, stopping",
+            "meaning_zh": "阻止"
+          },
+          {
+            "type": "component",
+            "value": "nirodha",
+            "meaning": "cessation, stopping; the Third Noble Truth: the cessation of suffering is possible",
+            "meaning_zh": "滅（第三聖諦）"
+          },
+          {
+            "type": "root",
+            "value": "√mārg",
+            "meaning": "to seek, to track; mārga = path, way",
+            "meaning_zh": "尋求、道路"
+          },
+          {
+            "type": "component",
+            "value": "mārgāḥ",
+            "meaning": "path; the Fourth Noble Truth: the Noble Eightfold Path as the means to cessation; masculine nominative plural closing the compound",
+            "meaning_zh": "道（第四聖諦）"
+          }
+        ],
+        "translation_zh": "無苦集滅道"
+      },
+      {
+        "id": "s4-w20",
+        "devanagari": "न ज्ञानं",
+        "iast": "na jñānaṃ",
+        "translation": "no knowledge, no wisdom-cognition",
+        "components": [
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "root",
+            "value": "√jñā",
+            "meaning": "to know",
+            "meaning_zh": "知"
+          },
+          {
+            "type": "component",
+            "value": "jñānaṃ",
+            "meaning": "knowledge, wisdom-cognition; within śūnyatā even the knowing faculty (jñāna) has no inherently existing essence — wisdom itself is empty",
+            "meaning_zh": "智"
+          }
+        ],
+        "translation_zh": "無智"
+      },
+      {
+        "id": "s4-w21",
+        "devanagari": "न प्राप्तिः",
+        "iast": "na prāptiḥ",
+        "translation": "no attainment",
+        "components": [
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "prefix",
+            "value": "pra-",
+            "meaning": "forth, forward; intensifying prefix",
+            "meaning_zh": "向前"
+          },
+          {
+            "type": "root",
+            "value": "√āp",
+            "meaning": "to obtain, to reach, to attain; prāpti = 'reaching, obtaining, attainment'",
+            "meaning_zh": "得、到達"
+          },
+          {
+            "type": "component",
+            "value": "prāptiḥ",
+            "meaning": "attainment, achievement; feminine nominative singular; the denial of prāpti negates the goal-orientation of the entire path — 'attainment' as an inherently existing result is unfindable",
+            "meaning_zh": "得"
+          }
+        ],
+        "translation_zh": "無得"
+      },
+      {
+        "id": "s4-w22",
+        "devanagari": "नाप्राप्तिः",
+        "iast": "nāprāptiḥ",
+        "translation": "no non-attainment",
+        "sandhi_note": "na + aprāptiḥ → nāprāptiḥ: vowel sandhi a + a → ā",
+        "components": [
+          {
+            "type": "negation",
+            "value": "na",
+            "meaning": "not",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "prefix",
+            "value": "a-",
+            "meaning": "not, un-; aprāpti = non-attainment, failure to attain",
+            "meaning_zh": "不"
+          },
+          {
+            "type": "component",
+            "value": "prāptiḥ",
+            "meaning": "attainment",
+            "meaning_zh": "得"
+          },
+          {
+            "type": "component",
+            "value": "aprāptiḥ",
+            "meaning": "non-attainment; nāprāptiḥ = 'no non-attainment' — the sutra negates both ends of the achieving/not-achieving axis, pointing to a liberation that is neither an achievement nor a failure, beyond attainment and non-attainment alike",
+            "meaning_zh": "不得（亦無不得）"
+          }
+        ],
+        "translation_zh": "亦無不得"
       }
     ]
   },
   {
     "id": "sentence-5",
-    "source": "無苦集滅道，無智亦無得",
+    "source": "Tasmac Chariputra apraptitvad bodhisattvasya prajnaparamitam asritya viharaty acittavaranah. Cittavarana-nastitvad atrastro viparyasa-atikranto nishtha-nirvana-praptah.",
     "words": [
       {
         "id": "s5-w1",
-        "devanagari": "न दुःखं",
-        "iast": "na duḥkhaṃ",
-        "translation": "無苦",
+        "devanagari": "तस्माच्",
+        "iast": "tasmāc",
+        "translation": "therefore",
+        "sandhi_note": "tasmāt + ch- → tasmāc ch-: palatal sandhi (same as s4-w1)",
         "components": [
-          { "type": "negation", "value": "na", "meaning": "無；非" },
-          { "type": "prefix", "value": "duḥ-", "meaning": "惡；苦；難（否定前綴）" },
-          { "type": "root", "value": "√kha", "meaning": "空間；空洞（原指車軸孔，轉喻感受空間）", "note": "duḥkha 與 sukha 對照：su=好，duḥ=壞，kha=空間。字根象徵車輪轉動的體驗，苦樂皆由感受空間的品質決定。" }
-        ]
+          {
+            "type": "pronoun",
+            "value": "tad (ablative)",
+            "meaning": "therefore, for this reason; draws the consequence from the preceding enumeration of negations",
+            "meaning_zh": "故此"
+          }
+        ],
+        "translation_zh": "是故"
       },
       {
         "id": "s5-w2",
-        "devanagari": "न समुदयो",
-        "iast": "na samudayo",
-        "translation": "無集",
+        "devanagari": "छारिपुत्र",
+        "iast": "chāriputra",
+        "translation": "Śāriputra",
+        "sandhi_note": "ś- → ch- after tasmāc (palatal sandhi, third occurrence)",
         "components": [
-          { "type": "negation", "value": "na", "meaning": "無；非" },
-          { "type": "prefix", "value": "sam-", "meaning": "共同；完全」" },
-          { "type": "prefix", "value": "ud-", "meaning": "向上；出現" },
-          { "type": "root", "value": "√i", "meaning": "去；流向；生起" }
-        ]
+          {
+            "type": "noun",
+            "value": "śāriputra",
+            "meaning": "Śāriputra; the disciple addressed; the sutra uses his name to signal each major doctrinal pivot",
+            "meaning_zh": "舍利子"
+          }
+        ],
+        "translation_zh": "舍利子"
       },
       {
         "id": "s5-w3",
-        "devanagari": "न निरोधो",
-        "iast": "na nirodho",
-        "translation": "無滅",
+        "devanagari": "अप्राप्तित्वाद्",
+        "iast": "aprāptitvād",
+        "translation": "because of non-attainment, due to the absence of attainment",
         "components": [
-          { "type": "negation", "value": "na", "meaning": "無；非" },
-          { "type": "prefix", "value": "ni-", "meaning": "向下；完全地」" },
-          { "type": "root", "value": "√rudh", "meaning": "阻止；封閉；滅止」" }
-        ]
+          {
+            "type": "prefix",
+            "value": "a-",
+            "meaning": "not; privative prefix",
+            "meaning_zh": "不"
+          },
+          {
+            "type": "component",
+            "value": "prāpti",
+            "meaning": "attainment",
+            "meaning_zh": "得"
+          },
+          {
+            "type": "suffix",
+            "value": "-tva",
+            "meaning": "abstract noun suffix: prāptitva = 'the state of attaining'; aprāptitva = 'the state of not-attaining, non-attainment-ness'",
+            "meaning_zh": "抽象名詞後綴"
+          },
+          {
+            "type": "suffix",
+            "value": "-āt (ablative)",
+            "meaning": "ablative causal: 'because of, on account of'; aprāptitvād = 'because of the [bodhisattva's realization of] non-attainment'; the entire bodhisattva's freedom flows from recognizing that there is nothing to attain",
+            "meaning_zh": "離格：以……故"
+          }
+        ],
+        "translation_zh": "以無所得故"
       },
       {
         "id": "s5-w4",
-        "devanagari": "न मार्गो",
-        "iast": "na mārgo",
-        "translation": "無道",
+        "devanagari": "बोधिसत्त्वस्य",
+        "iast": "bodhisattvasya",
+        "translation": "the bodhisattva's, of the bodhisattva",
         "components": [
-          { "type": "negation", "value": "na", "meaning": "無；非" },
-          { "type": "root", "value": "√mṛg", "meaning": "尋找；追蹤；探求之路" }
-        ]
+          {
+            "type": "component",
+            "value": "bodhisattva",
+            "meaning": "bodhisattva (see sentence-1 for full etymology)",
+            "meaning_zh": "菩薩"
+          },
+          {
+            "type": "suffix",
+            "value": "-sya",
+            "meaning": "masculine genitive singular: 'of the bodhisattva'; indicates possession — the mind that relies on prajñāpāramitā",
+            "meaning_zh": "陽性屬格"
+          }
+        ],
+        "translation_zh": "菩薩"
       },
       {
         "id": "s5-w5",
-        "devanagari": "न ज्ञानं",
-        "iast": "na jñānaṃ",
-        "translation": "無智",
+        "devanagari": "प्रज्ञापारमितां",
+        "iast": "prajñāpāramitām",
+        "translation": "the Perfection of Wisdom",
+        "is_high_freq": true,
         "components": [
-          { "type": "negation", "value": "na", "meaning": "無；非" },
-          { "type": "root", "value": "√jñā", "meaning": "知曉；認識」" },
-          { "type": "suffix", "value": "-ana", "meaning": "中性名詞語尾」" }
-        ]
+          {
+            "type": "component",
+            "value": "prajñāpāramitā",
+            "meaning": "the Perfection of Wisdom (see sentence-0 for full etymology)",
+            "meaning_zh": "般若波羅蜜多"
+          },
+          {
+            "type": "suffix",
+            "value": "-ām",
+            "meaning": "feminine accusative singular; the direct object of āśritya — 'having taken refuge in / relied upon the Perfection of Wisdom'",
+            "meaning_zh": "陰性賓格"
+          }
+        ],
+        "translation_zh": "般若波羅蜜多"
       },
       {
         "id": "s5-w6",
-        "devanagari": "न प्राप्तिः",
-        "iast": "na prāptiḥ",
-        "translation": "無得",
+        "devanagari": "आश्रित्य",
+        "iast": "āśritya",
+        "translation": "relying upon, having taken refuge in",
         "components": [
-          { "type": "negation", "value": "na", "meaning": "無；非" },
-          { "type": "prefix", "value": "pra-", "meaning": "向前；完全地" },
-          { "type": "root", "value": "√āp", "meaning": "得到；到達；獲取" },
-          { "type": "suffix", "value": "-ti", "meaning": "陰性抽象名詞語尾」" }
-        ]
+          {
+            "type": "prefix",
+            "value": "ā-",
+            "meaning": "toward, completely; directional prefix indicating complete reliance",
+            "meaning_zh": "完全依止"
+          },
+          {
+            "type": "root",
+            "value": "√śri",
+            "meaning": "to lean on, to rest on, to resort to; āśri = to rely on, to take refuge in",
+            "meaning_zh": "依靠、依止"
+          },
+          {
+            "type": "suffix",
+            "value": "-tya",
+            "meaning": "gerundive/absolutive (lyaP) suffix: 'having relied upon, by relying on'; āśritya is a gerund = 'relying upon [prajñāpāramitā], the bodhisattva dwells...'",
+            "meaning_zh": "副動詞：依止後"
+          }
+        ],
+        "translation_zh": "依止"
+      },
+      {
+        "id": "s5-w7",
+        "devanagari": "विहरत्य्",
+        "iast": "viharaty",
+        "translation": "dwells, abides, lives",
+        "sandhi_note": "viharati + a- (acittāvaraṇaḥ) → viharaty a-: semivowel sandhi — final -i before vowel a- becomes -y",
+        "components": [
+          {
+            "type": "prefix",
+            "value": "vi-",
+            "meaning": "apart, freely, in various ways; indicates a spacious, unobstructed mode of dwelling",
+            "meaning_zh": "自在地"
+          },
+          {
+            "type": "root",
+            "value": "√hṛ",
+            "meaning": "to hold, to carry, to move; vihāra = a place of dwelling, hence monastery; viharati = 'dwells, abides, lives in a state'",
+            "meaning_zh": "住、居"
+          },
+          {
+            "type": "suffix",
+            "value": "-ati → -aty (sandhi)",
+            "meaning": "third person singular present active indicative: 'he/she/it dwells'; the -i becomes -y before the following vowel a- of acittāvaraṇaḥ",
+            "meaning_zh": "第三人稱現在式（連聲）"
+          }
+        ],
+        "translation_zh": "住"
+      },
+      {
+        "id": "s5-w8",
+        "devanagari": "अचित्तावरणः",
+        "iast": "acittāvaraṇaḥ",
+        "translation": "without mental obstruction, with no veil over the mind",
+        "sandhi_note": "a + citta + āvaraṇa: the compound is a-citta-āvaraṇa; iast: a + cittā (citta + ā from āvaraṇa) → acittāvaraṇa",
+        "components": [
+          {
+            "type": "prefix",
+            "value": "a-",
+            "meaning": "not; privative — without",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "root",
+            "value": "√cit",
+            "meaning": "to perceive, to be aware; citta = mind, thought-stream, the cognitive continuity",
+            "meaning_zh": "思、知"
+          },
+          {
+            "type": "component",
+            "value": "citta",
+            "meaning": "mind, mental stream, the totality of mental activity",
+            "meaning_zh": "心"
+          },
+          {
+            "type": "root",
+            "value": "√vṛ",
+            "meaning": "to cover, to obstruct, to veil; āvaraṇa = covering, obstruction, veil",
+            "meaning_zh": "覆蓋、障礙"
+          },
+          {
+            "type": "component",
+            "value": "āvaraṇa",
+            "meaning": "obstruction, veil; Buddhist epistemology identifies two veils: kleśāvaraṇa (veil of afflictions) and jñeyāvaraṇa (veil of knowable objects)",
+            "meaning_zh": "罣礙"
+          },
+          {
+            "type": "suffix",
+            "value": "-aḥ",
+            "meaning": "masculine nominative singular; predicate of viharaty: 'dwells without mental obstruction'",
+            "meaning_zh": "陽性主格：心無罣礙"
+          }
+        ],
+        "translation_zh": "心無罣礙"
+      },
+      {
+        "id": "s5-w9",
+        "devanagari": "चित्तावरणनास्तित्वाद्",
+        "iast": "cittāvaraṇa-nāstitvād",
+        "translation": "because mental obstruction does not exist, due to the non-existence of mental veils",
+        "components": [
+          {
+            "type": "component",
+            "value": "cittāvaraṇa",
+            "meaning": "mental obstruction, veil of the mind",
+            "meaning_zh": "心之罣礙"
+          },
+          {
+            "type": "prefix",
+            "value": "na-",
+            "meaning": "not; negating prefix in the compound nāsti",
+            "meaning_zh": "不"
+          },
+          {
+            "type": "component",
+            "value": "āsti",
+            "meaning": "it is, it exists; from √as 'to be'; nāsti = 'it does not exist, there is no'",
+            "meaning_zh": "有、存在"
+          },
+          {
+            "type": "suffix",
+            "value": "-tva + -āt",
+            "meaning": "abstract noun + ablative causal: nāstitva = 'the state of not existing, non-existence'; nāstitvāt = 'because of non-existence'; cittāvaraṇa-nāstitvāt = 'because mental obstruction does not [inherently] exist'",
+            "meaning_zh": "抽象名詞+離格：因不存在"
+          }
+        ],
+        "translation_zh": "以無罣礙故"
+      },
+      {
+        "id": "s5-w10",
+        "devanagari": "अत्रस्तः",
+        "iast": "atrastaḥ",
+        "translation": "fearless, unafraid",
+        "components": [
+          {
+            "type": "prefix",
+            "value": "a-",
+            "meaning": "not; privative",
+            "meaning_zh": "無"
+          },
+          {
+            "type": "root",
+            "value": "√tras",
+            "meaning": "to tremble, to be afraid; trasta = 'frightened, trembling'; atrasta = fearless",
+            "meaning_zh": "恐懼、顫抖"
+          },
+          {
+            "type": "suffix",
+            "value": "-aḥ",
+            "meaning": "masculine nominative singular; predicate of the implied subject (bodhisattva): 'is fearless'",
+            "meaning_zh": "陽性主格：無恐怖"
+          }
+        ],
+        "translation_zh": "無有恐怖"
+      },
+      {
+        "id": "s5-w11",
+        "devanagari": "विपर्यासातिक्रान्तः",
+        "iast": "viparyāsa-atikrāntaḥ",
+        "translation": "having transcended all inversions/delusions",
+        "components": [
+          {
+            "type": "prefix",
+            "value": "vi-",
+            "meaning": "wrongly, perversely; vi + paryāsa = a turning upside-down",
+            "meaning_zh": "顛倒"
+          },
+          {
+            "type": "root",
+            "value": "√as (√i)",
+            "meaning": "to throw, to turn; paryāsa = turning around, inversion",
+            "meaning_zh": "翻轉"
+          },
+          {
+            "type": "component",
+            "value": "viparyāsa",
+            "meaning": "inversion, distortion; the four viparyāsas (inverted views): seeing the impermanent as permanent, suffering as pleasure, the impure as pure, the selfless as having a self",
+            "note": "The four viparyāsas are the fundamental cognitive distortions that maintain samsaric existence. The bodhisattva who realizes prajñāpāramitā has completely transcended all four inversions.",
+            "meaning_zh": "顛倒"
+          },
+          {
+            "type": "prefix",
+            "value": "ati-",
+            "meaning": "beyond, across, transcending; intensifying prefix",
+            "meaning_zh": "超越"
+          },
+          {
+            "type": "root",
+            "value": "√kram",
+            "meaning": "to step, to pass over; atikrānta = 'stepped over, transcended, gone beyond'",
+            "meaning_zh": "步越"
+          },
+          {
+            "type": "suffix",
+            "value": "-aḥ",
+            "meaning": "masculine nominative singular predicate",
+            "meaning_zh": "遠離顛倒"
+          }
+        ],
+        "translation_zh": "遠離顛倒夢想"
+      },
+      {
+        "id": "s5-w12",
+        "devanagari": "निष्ठानिर्वाणप्राप्तः",
+        "iast": "niṣṭhā-nirvāṇa-prāptaḥ",
+        "translation": "having attained the nirvāṇa of final completion",
+        "components": [
+          {
+            "type": "prefix",
+            "value": "niḥ-",
+            "meaning": "out, forth; intensifying prefix meaning complete finality",
+            "meaning_zh": "究竟、完全"
+          },
+          {
+            "type": "root",
+            "value": "√sthā",
+            "meaning": "to stand; niṣṭhā = 'the standing firm at the end, final consummation, ultimate completion'",
+            "meaning_zh": "立"
+          },
+          {
+            "type": "component",
+            "value": "niṣṭhā",
+            "meaning": "final accomplishment, ultimate completion, the end-point of the path",
+            "meaning_zh": "究竟"
+          },
+          {
+            "type": "root",
+            "value": "√nirvā",
+            "meaning": "to blow out, to be extinguished (ni + √vā: the wind stops blowing); nirvāṇa = the blowing-out of craving, aversion, and delusion",
+            "note": "nirvāṇa is the Buddha's primary goal-term: the complete cessation of all afflictions and the cessation of compelled rebirth. The compound niṣṭhā-nirvāṇa-prāptaḥ = 'one who has reached the nirvāṇa that is the ultimate completion' — i.e., parinirvāṇa, the irreversible final liberation.",
+            "meaning_zh": "息滅煩惱"
+          },
+          {
+            "type": "component",
+            "value": "nirvāṇa",
+            "meaning": "nirvāṇa, liberation, the blowing-out of all afflictions",
+            "meaning_zh": "涅槃"
+          },
+          {
+            "type": "prefix",
+            "value": "pra-",
+            "meaning": "forth; intensifying prefix of prāpta",
+            "meaning_zh": "向前"
+          },
+          {
+            "type": "root",
+            "value": "√āp",
+            "meaning": "to reach, to obtain; prāpta = 'reached, obtained, attained'",
+            "meaning_zh": "得"
+          },
+          {
+            "type": "suffix",
+            "value": "-aḥ",
+            "meaning": "masculine nominative singular: 'one who has reached/attained'",
+            "meaning_zh": "已得究竟涅槃"
+          }
+        ],
+        "translation_zh": "究竟涅槃"
       }
     ]
   },
   {
     "id": "sentence-6",
-    "source": "揭諦揭諦，波羅揭諦，波羅僧揭諦，菩提薩婆訶",
+    "source": "Tryadhva-vyavasthitah sarva-buddhah prajnaparamitam-asritya-anuttaram samyaksambodhim abhisambuddhah.",
     "words": [
       {
         "id": "s6-w1",
-        "devanagari": "हृदयं",
-        "iast": "hṛdayaṃ",
-        "translation": "心（心經之心）",
-        "is_high_freq": true,
+        "devanagari": "त्र्यध्वव्यवस्थिताः",
+        "iast": "tryadhva-vyavasthitāḥ",
+        "translation": "established in the three times, abiding across past, present, and future",
         "components": [
-          { "type": "root", "value": "√hṛd", "meaning": "心臟；核心；精髓", "note": "hṛdaya 是本經標題之字，意指『精要』與『核心』。此字根源於印歐語系的 *kerd-（心），亦是英文 heart 之遠親，象徵整部般若教法的精義所在。" },
-          { "type": "suffix", "value": "-aya", "meaning": "形成抽象名詞的語尾，意為『屬於心者』" }
-        ]
+          {
+            "type": "component",
+            "value": "tri",
+            "meaning": "three; numeric prefix from PIE *treyes, cognate with English three, Latin tres",
+            "meaning_zh": "三"
+          },
+          {
+            "type": "component",
+            "value": "adhvan",
+            "meaning": "path, way, distance; here: time-period, the three spans of time; tryadhvan = the three times (past, present, future)",
+            "meaning_zh": "時、道"
+          },
+          {
+            "type": "prefix",
+            "value": "vi + ava-",
+            "meaning": "clearly, properly, in a specific manner; prefix cluster of vyavasthita",
+            "meaning_zh": "安立、確立"
+          },
+          {
+            "type": "root",
+            "value": "√sthā",
+            "meaning": "to stand, to be established; vyavasthita = 'well-established, properly positioned'",
+            "meaning_zh": "立"
+          },
+          {
+            "type": "suffix",
+            "value": "-āḥ",
+            "meaning": "masculine nominative plural; agrees with sarva-buddhāḥ: 'all Buddhas [who are] established in the three times'",
+            "meaning_zh": "陽性主格複數：安立於三世"
+          }
+        ],
+        "translation_zh": "三世（所有）"
       },
       {
         "id": "s6-w2",
-        "devanagari": "गते गते",
-        "iast": "gate gate",
-        "translation": "揭諦揭諦（去啊，去啊）",
+        "devanagari": "सर्वबुद्धाः",
+        "iast": "sarva-buddhāḥ",
+        "translation": "all the Buddhas",
         "components": [
-          { "type": "root", "value": "√gam", "meaning": "去；行走；前進」" },
-          { "type": "suffix", "value": "-te", "meaning": "女性呼格過去被動分詞，呼喚『已前往者』" }
-        ]
+          {
+            "type": "component",
+            "value": "sarva",
+            "meaning": "all, every, without exception",
+            "meaning_zh": "一切"
+          },
+          {
+            "type": "root",
+            "value": "√budh",
+            "meaning": "to awaken, to know; buddha = the awakened one",
+            "meaning_zh": "覺悟"
+          },
+          {
+            "type": "component",
+            "value": "buddha",
+            "meaning": "the Awakened One; past passive participle of √budh: 'one who has awakened'; in Mahāyāna, buddhas are innumerable across all times and worlds",
+            "meaning_zh": "佛陀"
+          },
+          {
+            "type": "suffix",
+            "value": "-āḥ",
+            "meaning": "masculine nominative plural: 'all Buddhas' (subject)",
+            "meaning_zh": "陽性主格複數：諸佛"
+          }
+        ],
+        "translation_zh": "諸佛"
       },
       {
         "id": "s6-w3",
-        "devanagari": "पारगते",
-        "iast": "pāragate",
-        "translation": "波羅揭諦（到彼岸者）",
+        "devanagari": "प्रज्ञापारमितां",
+        "iast": "prajñāpāramitām",
+        "translation": "the Perfection of Wisdom",
+        "is_high_freq": true,
         "components": [
-          { "type": "component", "value": "pāra", "meaning": "彼岸；超越處" },
-          { "type": "root", "value": "√gam", "meaning": "去；渡越」" },
-          { "type": "suffix", "value": "-te", "meaning": "呼格分詞語尾" }
-        ]
+          {
+            "type": "component",
+            "value": "prajñāpāramitā",
+            "meaning": "the Perfection of Wisdom",
+            "meaning_zh": "般若波羅蜜多"
+          },
+          {
+            "type": "suffix",
+            "value": "-ām",
+            "meaning": "feminine accusative singular; object of āśritya",
+            "meaning_zh": "陰性賓格"
+          }
+        ],
+        "translation_zh": "般若波羅蜜多"
       },
       {
         "id": "s6-w4",
-        "devanagari": "पारसंगते",
-        "iast": "pārasaṃgate",
-        "translation": "波羅僧揭諦（眾人皆到彼岸）",
+        "devanagari": "आश्रित्य",
+        "iast": "āśritya",
+        "translation": "relying upon, having taken refuge in",
         "components": [
-          { "type": "component", "value": "pāra", "meaning": "彼岸」" },
-          { "type": "prefix", "value": "sam-", "meaning": "共同地；全體地」" },
-          { "type": "root", "value": "√gam", "meaning": "去；渡越" },
-          { "type": "suffix", "value": "-te", "meaning": "呼格分詞語尾" }
-        ]
+          {
+            "type": "root",
+            "value": "√śri",
+            "meaning": "to lean on, to rely on",
+            "meaning_zh": "依止"
+          },
+          {
+            "type": "suffix",
+            "value": "-tya (gerund)",
+            "meaning": "absolutive: 'having relied upon'; the same gerund used in sentence-5",
+            "meaning_zh": "副動詞"
+          }
+        ],
+        "translation_zh": "依止"
       },
       {
         "id": "s6-w5",
-        "devanagari": "बोधि",
-        "iast": "bodhi",
-        "translation": "菩提（覺悟）",
+        "devanagari": "अनुत्तरां",
+        "iast": "anuttarāṃ",
+        "translation": "unsurpassable, supreme",
         "components": [
-          { "type": "root", "value": "√budh", "meaning": "覺醒；了知；開悟" },
-          { "type": "suffix", "value": "-i", "meaning": "陰性名詞語尾，形成覺悟義」" }
-        ]
+          {
+            "type": "prefix",
+            "value": "an-",
+            "meaning": "not; privative before vowels",
+            "meaning_zh": "無上"
+          },
+          {
+            "type": "prefix",
+            "value": "ut-",
+            "meaning": "up, above; uttara = higher, superior",
+            "meaning_zh": "上、超"
+          },
+          {
+            "type": "component",
+            "value": "uttara",
+            "meaning": "higher, superior, what is above; anuttara = 'that which nothing is higher than, unsurpassed, supreme'",
+            "meaning_zh": "更高"
+          },
+          {
+            "type": "suffix",
+            "value": "-ām",
+            "meaning": "feminine accusative singular; agrees with sambodhim in gender/case through the compound: 'the unsurpassable samyaksambodhi'",
+            "meaning_zh": "陰性賓格：無上"
+          }
+        ],
+        "translation_zh": "無上"
       },
       {
         "id": "s6-w6",
+        "devanagari": "सम्यक्संबोधिम्",
+        "iast": "samyaksambodhim",
+        "translation": "perfect complete enlightenment",
+        "components": [
+          {
+            "type": "component",
+            "value": "samyak",
+            "meaning": "completely, perfectly, correctly; indeclinable adverb of completion; cognate with Latin semel ('once, totally'); samyak is the qualifier in the Noble Eightfold Path (samyak-dṛṣṭi = right view, etc.)",
+            "meaning_zh": "正、完全"
+          },
+          {
+            "type": "prefix",
+            "value": "sam-",
+            "meaning": "together, completely, fully",
+            "meaning_zh": "完全"
+          },
+          {
+            "type": "root",
+            "value": "√budh",
+            "meaning": "to awaken; sambodhi = complete awakening; samyaksambodhi = perfectly complete awakening",
+            "meaning_zh": "覺悟"
+          },
+          {
+            "type": "component",
+            "value": "sambodhi",
+            "meaning": "complete awakening, full enlightenment; the full realization of buddhahood",
+            "note": "samyaksambodhi is the term for the highest, fullest enlightenment — that of a completely awakened Buddha (samyaksambuddha), as distinguished from the partial enlightenment of an arhat or pratyekabuddha. This is the goal that all Buddhas across all times have achieved by relying on prajñāpāramitā.",
+            "meaning_zh": "正覺"
+          },
+          {
+            "type": "suffix",
+            "value": "-im",
+            "meaning": "feminine accusative singular: 'attained complete perfect enlightenment' (object of abhisambuddhāḥ)",
+            "meaning_zh": "陰性賓格：正等正覺"
+          }
+        ],
+        "translation_zh": "正等正覺"
+      },
+      {
+        "id": "s6-w7",
+        "devanagari": "अभिसम्बुद्धाः",
+        "iast": "abhisambuddhāḥ",
+        "translation": "have fully awakened, have completely realized [enlightenment]",
+        "components": [
+          {
+            "type": "prefix",
+            "value": "abhi-",
+            "meaning": "toward, completely, with full directness; intensifying prefix",
+            "meaning_zh": "現前、完全"
+          },
+          {
+            "type": "prefix",
+            "value": "sam-",
+            "meaning": "together, fully, completely",
+            "meaning_zh": "全然"
+          },
+          {
+            "type": "root",
+            "value": "√budh",
+            "meaning": "to awaken; abhisambuddha = 'fully and completely awakened'",
+            "meaning_zh": "覺悟"
+          },
+          {
+            "type": "suffix",
+            "value": "-āḥ",
+            "meaning": "masculine nominative plural; predicate of sarva-buddhāḥ: 'all Buddhas... have fully awakened to unsurpassable complete enlightenment'",
+            "meaning_zh": "陽性主格複數：現前覺悟"
+          }
+        ],
+        "translation_zh": "現前覺悟"
+      }
+    ]
+  },
+  {
+    "id": "sentence-7",
+    "source": "Tasmaj jnatavyam: prajnaparamita maha-mantro maha-vidya-mantro anuttara-mantro samasama-mantrah, sarva-duhkha-prasamanah, satyam amithyatvat. Prajnaparamitayam ukto mantrah.",
+    "words": [
+      {
+        "id": "s7-w1",
+        "devanagari": "तस्माज्",
+        "iast": "tasmāj",
+        "translation": "therefore, hence",
+        "sandhi_note": "tasmāt → tasmāj: external sandhi — final dental -t before palatal j- (jñātavyam) assimilates to palatal -j",
+        "components": [
+          {
+            "type": "pronoun",
+            "value": "tad (ablative)",
+            "meaning": "therefore; ablative of the demonstrative pronoun, used as an inferential connector; -t → -j by palatal assimilation before jñ-",
+            "meaning_zh": "故此（連聲）"
+          }
+        ],
+        "translation_zh": "故知"
+      },
+      {
+        "id": "s7-w2",
+        "devanagari": "ज्ञातव्यम्",
+        "iast": "jñātavyam",
+        "translation": "should be known, must be understood",
+        "components": [
+          {
+            "type": "root",
+            "value": "√jñā",
+            "meaning": "to know",
+            "meaning_zh": "知"
+          },
+          {
+            "type": "suffix",
+            "value": "-tavya",
+            "meaning": "gerundive (FPP) suffix: 'that which ought to be, must be, should be'; jñātavyam = 'it should be known, must be recognized'",
+            "meaning_zh": "義務分詞：應知"
+          },
+          {
+            "type": "suffix",
+            "value": "-m",
+            "meaning": "neuter nominative: the gerundive is used impersonally, meaning 'it is to be known [that]...'",
+            "meaning_zh": "中性主格"
+          }
+        ],
+        "translation_zh": "應當了知"
+      },
+      {
+        "id": "s7-w3",
+        "devanagari": "प्रज्ञापारमिता",
+        "iast": "prajñāpāramitā",
+        "translation": "the Perfection of Wisdom",
+        "is_high_freq": true,
+        "components": [
+          {
+            "type": "component",
+            "value": "prajñāpāramitā",
+            "meaning": "the Perfection of Wisdom; nominative singular — the grammatical subject of all the following predicate nouns (mahā-mantro etc.)",
+            "meaning_zh": "般若波羅蜜多（主語）"
+          }
+        ],
+        "translation_zh": "般若波羅蜜多"
+      },
+      {
+        "id": "s7-w4",
+        "devanagari": "महामन्त्रो",
+        "iast": "mahā-mantro",
+        "translation": "the great mantra",
+        "sandhi_note": "mahā-mantraḥ → mahā-mantro: visarga sandhi — -aḥ before voiced m- becomes -o",
+        "components": [
+          {
+            "type": "component",
+            "value": "mahā",
+            "meaning": "great, mighty; from √mah 'to be great'; indeclinable prefix used in compounds to denote supreme magnitude",
+            "meaning_zh": "大"
+          },
+          {
+            "type": "root",
+            "value": "√man",
+            "meaning": "to think, to contemplate; mantra = 'instrument of thought or protection'",
+            "meaning_zh": "思、護"
+          },
+          {
+            "type": "component",
+            "value": "mantra",
+            "meaning": "sacred formula, chant, spell; in Vedic usage: a verse of the Ṛgveda; in Buddhist usage: a powerful phonetic formula that protects and liberates; from man + tra (instrumentalizing suffix 'tool of thinking')",
+            "meaning_zh": "咒語"
+          },
+          {
+            "type": "suffix",
+            "value": "-aḥ → -o (sandhi)",
+            "meaning": "masculine nominative singular; -aḥ → -o before voiced m-",
+            "meaning_zh": "連聲：大咒"
+          }
+        ],
+        "translation_zh": "大咒"
+      },
+      {
+        "id": "s7-w5",
+        "devanagari": "महाविद्यामन्त्रो",
+        "iast": "mahā-vidyā-mantro",
+        "translation": "the great knowledge-mantra",
+        "sandhi_note": "mahā-vidyā-mantraḥ → mahā-vidyā-mantro: visarga -aḥ before voiced m- → -o",
+        "components": [
+          {
+            "type": "component",
+            "value": "mahā",
+            "meaning": "great",
+            "meaning_zh": "大"
+          },
+          {
+            "type": "root",
+            "value": "√vid",
+            "meaning": "to know; vidyā = knowledge, science, wisdom-lore",
+            "meaning_zh": "知；vidyā=明"
+          },
+          {
+            "type": "component",
+            "value": "vidyā",
+            "meaning": "knowledge, science, esoteric wisdom; in Tantric Buddhism, a vidyā can be a female deity or a mantra that embodies her power; mahā-vidyā = 'great knowledge/wisdom-lore'",
+            "meaning_zh": "明"
+          },
+          {
+            "type": "component",
+            "value": "mantra",
+            "meaning": "sacred formula",
+            "meaning_zh": "咒"
+          },
+          {
+            "type": "suffix",
+            "value": "-o (sandhi)",
+            "meaning": "masculine nominative singular, sandhi form",
+            "meaning_zh": "連聲：大明咒"
+          }
+        ],
+        "translation_zh": "大明咒"
+      },
+      {
+        "id": "s7-w6",
+        "devanagari": "अनुत्तरमन्त्रो",
+        "iast": "anuttara-mantro",
+        "translation": "the unsurpassed mantra",
+        "sandhi_note": "anuttara-mantraḥ → anuttara-mantro: visarga -aḥ before m- → -o",
+        "components": [
+          {
+            "type": "component",
+            "value": "anuttara",
+            "meaning": "unsurpassed, supreme (see s6-w5 for full etymology)",
+            "meaning_zh": "無上"
+          },
+          {
+            "type": "component",
+            "value": "mantra",
+            "meaning": "mantra",
+            "meaning_zh": "咒"
+          },
+          {
+            "type": "suffix",
+            "value": "-o (sandhi)",
+            "meaning": "masculine nominative singular",
+            "meaning_zh": "連聲：無上咒"
+          }
+        ],
+        "translation_zh": "無上咒"
+      },
+      {
+        "id": "s7-w7",
+        "devanagari": "समसममन्त्रः",
+        "iast": "samasama-mantraḥ",
+        "translation": "the incomparable mantra, the mantra equal to the unequaled",
+        "components": [
+          {
+            "type": "root",
+            "value": "√sam",
+            "meaning": "to be even, to be equal; sama = equal, same, even; cognate with English 'same'",
+            "meaning_zh": "等、平等"
+          },
+          {
+            "type": "component",
+            "value": "sama",
+            "meaning": "equal, comparable, same",
+            "meaning_zh": "等"
+          },
+          {
+            "type": "component",
+            "value": "samasama",
+            "meaning": "equal to the equal, equal to the incomparable; the doubling intensifies: 'of incomparable equality', 'equal to what nothing can equal'; a superlative idiom for absolute uniqueness",
+            "note": "samasama-mantraḥ is a Prākrit-influenced superlative formation. The closest English rendering would be 'the peerless mantra' or 'the mantra equal to the unsurpassable'. It closes the four-fold praise (great mantra, great knowledge-mantra, unsurpassed mantra, incomparable mantra) with an absolute superlative.",
+            "meaning_zh": "無等等"
+          },
+          {
+            "type": "component",
+            "value": "mantraḥ",
+            "meaning": "mantra; masculine nominative singular in final position (no sandhi with following sarva-)",
+            "meaning_zh": "咒（無等等咒）"
+          }
+        ],
+        "translation_zh": "無等等咒"
+      },
+      {
+        "id": "s7-w8",
+        "devanagari": "सर्वदुःखप्रशमनः",
+        "iast": "sarva-duḥkha-praśamanaḥ",
+        "translation": "the allayer of all suffering, the one that pacifies all suffering",
+        "components": [
+          {
+            "type": "component",
+            "value": "sarva",
+            "meaning": "all, every",
+            "meaning_zh": "一切"
+          },
+          {
+            "type": "component",
+            "value": "duḥkha",
+            "meaning": "suffering, unsatisfactoriness (see s4-w19 for full etymology)",
+            "meaning_zh": "苦"
+          },
+          {
+            "type": "prefix",
+            "value": "pra-",
+            "meaning": "completely, thoroughly",
+            "meaning_zh": "完全"
+          },
+          {
+            "type": "root",
+            "value": "√śam",
+            "meaning": "to become calm, to be pacified; praśamana = 'the pacifying, the stilling, the allaying'",
+            "meaning_zh": "息、靜"
+          },
+          {
+            "type": "component",
+            "value": "praśamanaḥ",
+            "meaning": "pacifier, allayer; masculine nominative singular; this is the functional purpose of the mantra: not merely to be recited but to act as the instrument by which all suffering is pacified in the practitioner who realizes prajñāpāramitā",
+            "meaning_zh": "能除一切苦"
+          }
+        ],
+        "translation_zh": "能除一切苦"
+      },
+      {
+        "id": "s7-w9",
+        "devanagari": "सत्यम्",
+        "iast": "satyam",
+        "translation": "truly, in truth, for it is true",
+        "components": [
+          {
+            "type": "root",
+            "value": "√as",
+            "meaning": "to be, to exist; sat = 'being, real, true'; satya = 'what is real, truth'",
+            "meaning_zh": "有；satya=真實"
+          },
+          {
+            "type": "suffix",
+            "value": "-ya",
+            "meaning": "abstract/adjectival suffix: satya = 'truth, what is really so'; satyam here is an adverb: 'truly, in truth'",
+            "meaning_zh": "形容後綴：真實"
+          }
+        ],
+        "translation_zh": "真實"
+      },
+      {
+        "id": "s7-w10",
+        "devanagari": "अमिथ्यात्वात्",
+        "iast": "amithyatvāt",
+        "translation": "because of its non-falsity, since it is not false",
+        "components": [
+          {
+            "type": "prefix",
+            "value": "a-",
+            "meaning": "not; privative",
+            "meaning_zh": "不"
+          },
+          {
+            "type": "root",
+            "value": "√mith",
+            "meaning": "to alternate, to be inconsistent; mithyā = 'falsely, wrongly, in the opposite way'",
+            "meaning_zh": "虛偽"
+          },
+          {
+            "type": "component",
+            "value": "mithyā",
+            "meaning": "false, wrong, incorrect; in the Buddhist eight-fold path, mithyā-dṛṣṭi = wrong view; amithyā = 'not false, true'",
+            "meaning_zh": "虛妄"
+          },
+          {
+            "type": "suffix",
+            "value": "-tva + -āt",
+            "meaning": "abstract noun + ablative: amithyatva = 'the state of being non-false, non-falsity'; amithyatvāt = 'because of its non-falsity'; the sutra certifies the mantra's efficacy by asserting its truth-value",
+            "meaning_zh": "抽象名詞+離格：以不虛妄故"
+          }
+        ],
+        "translation_zh": "不虛妄故"
+      },
+      {
+        "id": "s7-w11",
+        "devanagari": "प्रज्ञापारमितायाम्",
+        "iast": "prajñāpāramitāyām",
+        "translation": "in the Perfection of Wisdom",
+        "components": [
+          {
+            "type": "component",
+            "value": "prajñāpāramitā",
+            "meaning": "the Perfection of Wisdom",
+            "meaning_zh": "般若波羅蜜多"
+          },
+          {
+            "type": "suffix",
+            "value": "-yām",
+            "meaning": "feminine locative singular: 'in, within'; the mantra is declared/spoken within the Perfection of Wisdom — meaning it is part of this text and inseparable from prajñā itself",
+            "meaning_zh": "陰性位格：於……中"
+          }
+        ],
+        "translation_zh": "般若波羅蜜多（中）"
+      },
+      {
+        "id": "s7-w12",
+        "devanagari": "उक्तो",
+        "iast": "ukto",
+        "translation": "spoken, declared, proclaimed",
+        "sandhi_note": "uktaḥ → ukto: visarga -aḥ before voiced m- → -o",
+        "components": [
+          {
+            "type": "root",
+            "value": "√vac",
+            "meaning": "to speak, to say; ukta is the past passive participle (irregular: vac → uc + -ta → ukta)",
+            "meaning_zh": "說"
+          },
+          {
+            "type": "suffix",
+            "value": "-aḥ → -o (sandhi)",
+            "meaning": "masculine nominative singular: 'having been declared / is declared'; agrees with mantraḥ = 'the mantra declared/spoken in the Perfection of Wisdom'",
+            "meaning_zh": "連聲：所說的"
+          }
+        ],
+        "translation_zh": "所說"
+      },
+      {
+        "id": "s7-w13",
+        "devanagari": "मन्त्रः",
+        "iast": "mantraḥ",
+        "translation": "the mantra",
+        "components": [
+          {
+            "type": "root",
+            "value": "√man",
+            "meaning": "to think, to protect through thought",
+            "meaning_zh": "思"
+          },
+          {
+            "type": "component",
+            "value": "mantraḥ",
+            "meaning": "the mantra; masculine nominative singular; subject of ukto — 'the mantra declared in the Perfection of Wisdom [is as follows]'; this sentence serves as the formal introduction before the mantra itself is given",
+            "meaning_zh": "咒語（主語）"
+          }
+        ],
+        "translation_zh": "咒語"
+      }
+    ]
+  },
+  {
+    "id": "sentence-8",
+    "source": "Tadyatha: Gate gate paragate parasamgate bodhisvaha. Iti prajnaparamita-hridayam samaptam.",
+    "words": [
+      {
+        "id": "s8-w1",
+        "devanagari": "तद्यथा",
+        "iast": "tad yathā",
+        "translation": "namely, it is thus, that is to say:",
+        "sandhi_note": "tad yathā: tad = neuter demonstrative; yathā = 'as, in the following way'; in BHS tad yathā / tadyathā is the standard mantra introduction formula",
+        "components": [
+          {
+            "type": "pronoun",
+            "value": "tad",
+            "meaning": "that; neuter nominative demonstrative; here: 'that [mantra is as follows]'",
+            "meaning_zh": "如是"
+          },
+          {
+            "type": "indeclinable",
+            "value": "yathā",
+            "meaning": "as, in the manner that; correlative adverb; tad yathā = 'it is thus, namely:'; the standard formula that precedes a dhāraṇī or mantra in Buddhist Sanskrit texts",
+            "meaning_zh": "如、如下"
+          }
+        ],
+        "translation_zh": "即說咒曰："
+      },
+      {
+        "id": "s8-w2",
+        "devanagari": "गते",
+        "iast": "gate",
+        "translation": "gone! O gone! (1st mantra syllable)",
+        "components": [
+          {
+            "type": "root",
+            "value": "√gam",
+            "meaning": "to go, to move, to proceed; one of the most fundamental roots in Sanskrit; cognate with Greek bainō, Latin venio (from *gwem-), English come",
+            "meaning_zh": "去、行"
+          },
+          {
+            "type": "suffix",
+            "value": "-ta (past passive participle)",
+            "meaning": "gata = 'gone, departed, having moved'; the PPP of √gam",
+            "meaning_zh": "過去被動分詞"
+          },
+          {
+            "type": "suffix",
+            "value": "-e (locative singular)",
+            "meaning": "neuter/feminine locative singular: 'in going, in the gone state'; or as vocative: 'O you who have gone!'",
+            "note": "gate is the central word of the Heart Sutra's mantra and is grammatically ambiguous by design. It can be analyzed as: (1) locative of gata = 'in the going, in the state of having gone'; (2) vocative of gata = 'O gone one!'; (3) in BHS, an imperative-like exclamation. The ambiguity is intentional — the mantra works on multiple levels simultaneously. Each repetition deepens the invitation to move, to cross, to go beyond.",
+            "meaning_zh": "位格/呼格：揭諦"
+          }
+        ],
+        "translation_zh": "揭諦"
+      },
+      {
+        "id": "s8-w3",
+        "devanagari": "गते",
+        "iast": "gate",
+        "translation": "gone! gone! (2nd repetition)",
+        "components": [
+          {
+            "type": "root",
+            "value": "√gam",
+            "meaning": "to go",
+            "meaning_zh": "去"
+          },
+          {
+            "type": "suffix",
+            "value": "-te (locative/vocative)",
+            "meaning": "repetition of gate; in Sanskrit mantra practice, immediate repetition intensifies the phonetic and meditative effect; some commentators read the two gates as addressing two levels: conventional and ultimate reality",
+            "meaning_zh": "位格/呼格（重複）"
+          }
+        ],
+        "translation_zh": "揭諦"
+      },
+      {
+        "id": "s8-w4",
+        "devanagari": "पारगते",
+        "iast": "pāragate",
+        "translation": "gone beyond! (3rd mantra syllable)",
+        "components": [
+          {
+            "type": "component",
+            "value": "pāra",
+            "meaning": "the farther shore, the beyond, the other side; pāra is the fundamental Mahāyāna spatial metaphor: saṃsāra = this shore; nirvāṇa = the other shore (pāra)",
+            "meaning_zh": "彼岸"
+          },
+          {
+            "type": "root",
+            "value": "√gam",
+            "meaning": "to go",
+            "meaning_zh": "去"
+          },
+          {
+            "type": "suffix",
+            "value": "-te",
+            "meaning": "locative/vocative of gata; pāragate = 'gone to the farther shore, gone beyond'; deepens the movement initiated by gate gate — not just gone but gone all the way across",
+            "meaning_zh": "位格：波羅揭諦"
+          }
+        ],
+        "translation_zh": "波羅揭諦"
+      },
+      {
+        "id": "s8-w5",
+        "devanagari": "पारसंगते",
+        "iast": "pārasaṃgate",
+        "translation": "completely gone beyond! (4th mantra syllable)",
+        "components": [
+          {
+            "type": "component",
+            "value": "pāra",
+            "meaning": "the farther shore, beyond",
+            "meaning_zh": "彼岸"
+          },
+          {
+            "type": "prefix",
+            "value": "sam-",
+            "meaning": "completely, entirely, together; the intensifying prefix that makes the movement total and irreversible",
+            "meaning_zh": "完全、一起"
+          },
+          {
+            "type": "root",
+            "value": "√gam",
+            "meaning": "to go",
+            "meaning_zh": "去"
+          },
+          {
+            "type": "suffix",
+            "value": "-te",
+            "meaning": "locative/vocative of gata; pārasaṃgate = 'completely gone to the farther shore'; sam- intensifies pāragate into a total, irreversible transcendence — every trace of the near shore is left behind",
+            "note": "The four syllabic units gate gate pāragate pārasaṃgate are progressively deeper going: gone / gone / gone to the far shore / completely gone to the far shore. Each step removes another conceptual foothold. Tibetan commentators often read these as four stages of the path: śravakayāna, pratyekabuddhayāna, bodhisattvayāna, and full buddhahood.",
+            "meaning_zh": "波羅僧揭諦"
+          }
+        ],
+        "translation_zh": "波羅僧揭諦"
+      },
+      {
+        "id": "s8-w6",
+        "devanagari": "बोधि",
+        "iast": "bodhi",
+        "translation": "awakening! enlightenment! (5th mantra syllable)",
+        "components": [
+          {
+            "type": "root",
+            "value": "√budh",
+            "meaning": "to awaken, to know directly; the root that gives both bodhi (awakening) and buddha (the awakened one)",
+            "meaning_zh": "覺悟"
+          },
+          {
+            "type": "suffix",
+            "value": "-i",
+            "meaning": "thematic vowel forming the noun bodhi 'awakening, enlightenment'; in the mantra, bodhi stands alone as an exclamatory nominative or vocative: 'Awakening!' — the destination of the going",
+            "note": "bodhi in the mantra functions as the goal-term: gate gate pāragate pārasaṃgate — the movement — leads to bodhi — the arrival. The mantra encodes the entire path: go, go, go beyond, completely go beyond, [arrive at] awakening! The final svāhā seals it.",
+            "meaning_zh": "名詞後綴：菩提"
+          }
+        ],
+        "translation_zh": "菩提"
+      },
+      {
+        "id": "s8-w7",
         "devanagari": "स्वाहा",
         "iast": "svāhā",
-        "translation": "薩婆訶（吉祥成就）",
+        "translation": "svāhā! — so be it, hail, may it be accomplished!",
         "components": [
-          { "type": "component", "value": "su-", "meaning": "善；吉祥」" },
-          { "type": "root", "value": "√hā", "meaning": "奉獻；供養；放下」" },
-          { "type": "particle", "value": "svāhā", "meaning": "吉祥！成就！（祭祀咒語的圓滿語）" }
-        ]
+          {
+            "type": "root",
+            "value": "√su + √ah",
+            "meaning": "su = well, auspiciously; āha = speaking, utterance; or from the Vedic invocation su + āhuti (well-offered oblation); svāhā is the ancient Vedic mantra-sealer spoken when offering into the fire",
+            "meaning_zh": "吉祥供奉"
+          },
+          {
+            "type": "particle",
+            "value": "svāhā",
+            "meaning": "the closing seal of a mantra or dhāraṇī: 'Hail! So be it! May this be accomplished!'; in Vedic ritual it is cried when casting an oblation into the sacrificial fire; in Buddhist mantras it seals and releases the mantra's power",
+            "note": "svāhā appears at the end of most Buddhist mantras and dhāraṇīs (e.g., oṃ maṇi padme hūṃ / oṃ gate gate... svāhā). It is not translatable as a single word but functions as a performative utterance — speaking it enacts what it names. The Heart Sutra mantra thus ends with this ancient sealing cry, completing the movement from gate (going) through bodhi (awakening) to svāhā (accomplished/sealed).",
+            "meaning_zh": "娑婆訶（圓滿印可）"
+          }
+        ],
+        "translation_zh": "娑婆訶"
+      },
+      {
+        "id": "s8-w8",
+        "devanagari": "इति",
+        "iast": "iti",
+        "translation": "thus, so, here ends",
+        "components": [
+          {
+            "type": "particle",
+            "value": "iti",
+            "meaning": "thus, so; the closing particle of a Sanskrit text or section; marks the end of a quoted passage, speech, or title; iti = 'thus it was, this is how it stands, end-quote'",
+            "meaning_zh": "如是（結尾引用詞）"
+          }
+        ],
+        "translation_zh": "如是"
+      },
+      {
+        "id": "s8-w9",
+        "devanagari": "प्रज्ञापारमिताहृदयं",
+        "iast": "prajñā-pāramitā-hṛdayaṃ",
+        "translation": "the Heart of the Perfection of Wisdom",
+        "is_high_freq": true,
+        "components": [
+          {
+            "type": "component",
+            "value": "prajñāpāramitā",
+            "meaning": "the Perfection of Wisdom (see sentence-0 for full etymology)",
+            "meaning_zh": "般若波羅蜜多"
+          },
+          {
+            "type": "root",
+            "value": "√hṛd",
+            "meaning": "heart (both anatomical and as the seat of consciousness and understanding); from PIE *kerd-, cognate with Latin cor/cordis, Greek kardia, English heart, core",
+            "meaning_zh": "心"
+          },
+          {
+            "type": "component",
+            "value": "hṛdaya",
+            "meaning": "heart; in Sanskrit: the physical heart AND the essential core, the quintessence; hṛdayaṃ = 'the heart, the quintessence of'; prajñā-pāramitā-hṛdayaṃ = 'the Heart/Quintessence of the Perfection of Wisdom'",
+            "note": "The title of the sutra: prajñāpāramitāhṛdayam. The word hṛdaya carries the sense of both 'heart' (seat of life) and 'essence, quintessence' (most concentrated, vital part). The sutra is thus the Heart-Teaching of the Perfection of Wisdom — its essential, condensed core, the beating center out of which all the larger prajñāpāramitā literature flows.",
+            "meaning_zh": "心、精髓"
+          },
+          {
+            "type": "suffix",
+            "value": "-m (anusvāra)",
+            "meaning": "neuter nominative singular: the title of the text, stated in closing according to Sanskrit textual convention",
+            "meaning_zh": "中性主格：心經"
+          }
+        ],
+        "translation_zh": "般若波羅蜜多心經"
+      },
+      {
+        "id": "s8-w10",
+        "devanagari": "समाप्तम्",
+        "iast": "samāptam",
+        "translation": "is completed, has come to an end",
+        "components": [
+          {
+            "type": "prefix",
+            "value": "sam-",
+            "meaning": "completely, fully, in totality",
+            "meaning_zh": "完全"
+          },
+          {
+            "type": "prefix",
+            "value": "ā-",
+            "meaning": "toward, to completion",
+            "meaning_zh": "到達"
+          },
+          {
+            "type": "root",
+            "value": "√āp",
+            "meaning": "to reach, to obtain, to complete; samāp = 'to complete entirely, to bring to a full close'",
+            "meaning_zh": "完成"
+          },
+          {
+            "type": "suffix",
+            "value": "-tam (past passive participle)",
+            "meaning": "neuter nominative singular: 'has been fully completed'; samāptam is the standard Sanskrit colophon word signaling the completion of a text",
+            "note": "samāptam is the closing word of the Heart Sutra. The final formula iti prajñāpāramitāhṛdayaṃ samāptam = 'Thus [ends] the Heart of the Perfection of Wisdom. Completed.' It follows the classical Sanskrit convention for ending a text: quoting the title in the final line and then declaring samāptam.",
+            "meaning_zh": "圓滿（結尾詞）"
+          }
+        ],
+        "translation_zh": "圓滿"
       }
     ]
   }
