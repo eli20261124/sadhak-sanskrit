@@ -68,13 +68,7 @@ Open `http://localhost:8080` in a browser.
 
 **[https://eli20261124.github.io/sadhak-sanskrit/](https://eli20261124.github.io/sadhak-sanskrit/)**
 
-### 本地運行
 
-```bash
-python3 -m http.server 8080
-```
-
-開啟瀏覽器訪問 `http://localhost:8080`
 
 ### 技術架構
 
